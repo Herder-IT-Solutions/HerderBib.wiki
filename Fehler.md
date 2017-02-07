@@ -1,0 +1,2 @@
+# Fehler Codes
+* Fehler 1: Die ISBN die beim "Einpflegen" eingegeben wurde, konnte nicht erkannt werden. Erkannt werden nur gültige ISBN-13 Nummern, mögliche Fehler sind die falsche Länge oder die falsche [Prüfziffer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#Formeln_zur_Berechnung_der_Pr.C3.BCfziffer).
