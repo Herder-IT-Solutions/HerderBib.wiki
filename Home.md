@@ -13,8 +13,8 @@ Wenn Sie eine Reihe neu gekaufter Bücher in das System einpflegen wollen, bitte
 Tragen Sie im 2. Eingabefeld die ISBN des Buches ein. Diese befindet sich üblicherweise auf dem Buchrücken. Bitte tragen Sie hier 13 Ziffern ein (ignorieren sie Leerzeichen und Bindestriche). 
 Bitte wählen Sie auch das Fach des Buches aus der Liste aus.
 Nun geben Sie die Anzahl dieses Buches ein. Wollen Sie also für eine Klasse von 30 Schülern, die alle ein Mathebuch von der Schule benötigen folgende Optionen aus:
-Name: Rechnen & Messen 5/6, Cornelsen
-ISBN: 9783123456789
-Fach: Mathematik
-Anzahl: 30
+1. Name: Rechnen & Messen 5/6, Cornelsen
+1. ISBN: 9783123456789
+1. Fach: Mathematik
+1. Anzahl: 30
 Dann bestätigen Sie ihre Auswahl mit Zum Drucken übergehen.
