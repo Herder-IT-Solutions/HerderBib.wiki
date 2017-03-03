@@ -1,1 +1,1 @@
-Welcome to the HerderBib wiki!
+Willkommen bei der Wiki des HerderBib-Projektes.
