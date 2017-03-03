@@ -22,7 +22,7 @@ Nun geben Sie die Anzahl dieses Buches ein. Wollen Sie also für eine Klasse von
 * Fach: Mathematik
 * Anzahl: 30
 
-Dann bestätigen Sie ihre Auswahl mit Zum Drucken übergehen.
+Dann bestätigen Sie ihre Auswahl mit "Zum Drucken übergehen".
 
 ##Druckfunktion
 TODO
