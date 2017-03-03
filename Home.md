@@ -7,4 +7,4 @@ Sind Sie auf der Suche nach einer [[Bedienungsanleitung]]?
 
 ##Mitarbeiter
 
-Wie habe ich Zugriff auf [[Git übers Schulnetzwerk]]?
+Wie habe ich Zugriff auf [[Git vom Schulnetzwerk]] aus?
