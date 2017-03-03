@@ -22,7 +22,8 @@ Nun geben Sie die Anzahl dieses Buches ein. Wollen Sie also für eine Klasse von
 * Fach: Mathematik
 * Anzahl: 30
 
-Dann bestätigen Sie ihre Auswahl mit "Zum Drucken übergehen".
+Dann bestätigen Sie ihre Auswahl mit "Zur Druckwarteschlange hinzufügen".
 
 ##Druckfunktion
-TODO
+
+Öffnen Sie den Tab "Druckauftrag". Hier können Sie die gesamte Druckwarteschlange drucken in dem Sie auf den einzigen Knopf drücken. Im unteren Feld wird ihnen weiterhin angezeigt was in der Warteschlange gespeichert wird.
