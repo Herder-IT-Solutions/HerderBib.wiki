@@ -30,15 +30,15 @@ Dann bestätigen Sie ihre Auswahl mit "Zur Druckwarteschlange hinzufügen".
 
 #Informationen betrachten und verändern
 
-##Schüler
+###Schüler
 
-##Bücher
+###Bücher
 
-##Buchtypen
+###Buchtypen
 
-##Ausleihbeziehungen
+###Ausleihbeziehungen
 
-##Administration
+###Administration
 
 Der Administration dient der Verwaltung der Datenbank. Sollten Sie Zugang zum Administrator-Passwort erhalten haben, so können Sie dies im Eingabefeld eintragen. Wenn sie auf den Anmeldeknopf drücken haben Sie Zugriff auf erweiterte Funktionalität wie die Bearbeitung von Schülerdaten.
 
