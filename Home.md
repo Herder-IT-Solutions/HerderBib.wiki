@@ -4,6 +4,7 @@ Dieses Wiki ist für:
 ##Anwender
 
 Sind Sie auf der Suche nach einer [[Bedienungsanleitung]]?
+
 Sind Sie auf einen kryptischen [[Fehler]] gestoßen?
 
 ##Mitarbeiter
