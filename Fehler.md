@@ -3,3 +3,4 @@
 * Fehler 2: Die ISBN die beim "Einpflegen" eingegeben wurde, ist zu kurz oder zu lang, Sie muss 13 Ziffern lang sein.
 * Fehler 3: Eine der Daten die eingegeben wurden entsprechen nicht dem vorgegebenen Format, beispielsweise sind Felder lehr oder statt Zahlen Buchstaben.
 * Fehler 4: Die eingegebene ISBN ist keinem Buchtyp zugeordnet.
+* Fehler 5: Die Buch-Identifikationsnummer ist keinem Buch zugeordnet. Dieser Fehler findet statt wenn Sie ein Buch verändern oder den Code neu ausdrucken wollen, aber in der Datenbank der eingegebenen Nummer kein Buch zugeordnet ist.
