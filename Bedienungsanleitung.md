@@ -24,21 +24,21 @@ Nun geben Sie die Anzahl dieses Buches ein. Wollen Sie also für eine Klasse von
 
 Dann bestätigen Sie ihre Auswahl mit "Zur Druckwarteschlange hinzufügen".
 
-##Druckfunktion
+## Druckfunktion
 
 Öffnen Sie den Tab "Druckauftrag". Hier können Sie die gesamte Druckwarteschlange drucken in dem Sie auf den einzigen Knopf drücken. Im unteren Feld wird ihnen weiterhin angezeigt was in der Warteschlange gespeichert wird.
 
-#Informationen betrachten und verändern
+# Informationen betrachten und verändern
 
-###Schüler
+### Schüler
 
-###Bücher
+### Bücher
 
-###Buchtypen
+### Buchtypen
 
-###Ausleihbeziehungen
+### Ausleihbeziehungen
 
-###Administration
+### Administration
 
 Der Administration dient der Verwaltung der Datenbank. Sollten Sie Zugang zum Administrator-Passwort erhalten haben, so können Sie dies im Eingabefeld eintragen. Wenn sie auf den Anmeldeknopf drücken haben Sie Zugriff auf erweiterte Funktionalität wie die Bearbeitung von Schülerdaten.
 
