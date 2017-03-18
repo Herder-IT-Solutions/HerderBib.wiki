@@ -36,6 +36,9 @@ Dann bestätigen Sie ihre Auswahl mit "Zur Druckwarteschlange hinzufügen".
 
 ### Buchtypen
 
+Im Tab Buchtyp können Sie Buchtypen anzeigen und verändern. Ein Buchtyp ist im Prinzip eine Buchklasse, die viele Bücher enthält. Wenn Sie also ein gleiches Mathematikbuch 30mal kaufen, so ist der Buchtyp dann dieses Mathebuch.
+Wenn Sie die Daten eines Buchtyps anzeigen wollen, müssen Sie zunächst die ISBN eines der Bücher eingeben, dann drücken Sie auf "Buchtyp anzeigen". Jetzt werden ihnen auch der Buchname und das zugehörige Fach angezeigt. Diese beiden Felder können Sie bearbeiten und anschließend auf "Daten verändern".
+
 ### Ausleihbeziehungen
 
 ### Administration
