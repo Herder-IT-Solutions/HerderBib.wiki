@@ -1,7 +1,7 @@
 Willkommen bei der Wiki des HerderBib-Projektes.
 Dieses Wiki ist für:
 
-## nwender
+## Anwender
 
 Sind Sie auf der Suche nach einer [[Bedienungsanleitung]]?
 
