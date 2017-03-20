@@ -7,6 +7,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Erweiterbarkeit
 - Was ein SysAdmin wissen sollte...
 - Testwerte in der Datenbank
+- unterschied Schüler- und Buch-ID
 
 ## Datenbank
 
