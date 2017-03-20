@@ -9,7 +9,7 @@ Um ein Buch zurückzugeben wählen Sie im Hauptmenü die zweite Registerkarte, *
 
 ## Neue Bücher in das System eintragen
 
-Wenn Sie eine Reihe neu gekaufter Bücher in das System einpflegen wollen, wählen Sie bitte im Hauptmenü die 3. Registerkarte **"Einpflegen"** aus. Geben Sie im obersten Eingabefeld den Namen des Buches ein. Bitte geben Sie ihn in dieser Form an: "Name Klasse, Verlag".
+Wenn Sie eine Reihe neu gekaufter Bücher eines noch nicht vorhandenen Buchtyps in das System einpflegen wollen, wählen Sie bitte im Hauptmenü die 3. Registerkarte **"Einpflegen"** aus. Geben Sie im obersten Eingabefeld den Namen des Buches ein. Bitte geben Sie ihn in dieser Form an: "Name Klasse, Verlag".
 
 Tragen Sie im 2. Eingabefeld die ISBN des Buches ein. Diese befindet sich üblicherweise auf dem Buchrücken. Bitte tragen Sie hier 13 Ziffern ein (ignorieren sie Leerzeichen und Bindestriche).
 
@@ -22,7 +22,11 @@ Nun geben Sie die einzupflegende Anzahl des Buchtyps ein. Wollen Sie also für e
 * Fach: Mathematik
 * Anzahl: 30
 
-Fügen Sie dem Namen bei Bedarf auch die Auflage hinzu. Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Es werden der angegebenen Anzahl entsprechend einmalige IDs in Form von Barcodes zum einkleben in die neuen Bücher generiert. Diese können Sie wie folgt ausdrucken.
+Fügen Sie dem Namen bei Bedarf auch die Auflage hinzu. 
+
+Wenn Sie neue Exemplare eines bereits vorhandenen Buchtyps hinzufügen wollen, genügt das Ausfüllen der Felder: ISBN und Anzahl.
+
+Zum Schluss bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Es werden der angegebenen Anzahl entsprechend einmalige IDs in Form von Barcodes zum einkleben in die neuen Bücher generiert. Diese können Sie wie folgt ausdrucken.
 
 ## Druckfunktion
 
