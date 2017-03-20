@@ -1,15 +1,15 @@
 # Grundfunktionen
 ### Ein Buch ausleihen
 
-Um ein Buch auszuleihen wählen Sie im Hauptmenü die erste Registerkarte, "Ausleihen" aus. Navigieren Sie ihren Mauszeiger in das obere Eingabefeld und klicken Sie um eine Eingabe durchzuführen. Nun scannen Sie mit dem Barcodescanner den Barcode der dem betreffenden Schüler zugeordnet ist oder geben Sie dessen Schüler-ID per Hand ein. Warten Sie auf den Signalton, dann navigieren Sie in das zweite Eingabefeld. Scannen Sie jetzt bitte die Buch-ID des Buches oder geben Sie diese per Hand ein. **Achtung!** Bitte scannen Sie den von der Schule eingeklebten Barcode und nicht den Barcode der auf dem Buch vom Verlag her gedruckt wurde. Warten Sie auf den Signalton und bestätigen Sie die Daten in dem Sie auf **Ausleihen** drücken.
+Um ein Buch auszuleihen wählen Sie im Hauptmenü die erste Registerkarte, **"Ausleihen"** aus. Navigieren Sie ihren Mauszeiger in das obere Eingabefeld und klicken Sie um eine Eingabe durchzuführen. Nun scannen Sie mit dem Barcodescanner den Barcode der dem betreffenden Schüler zugeordnet ist oder geben Sie dessen Schüler-ID per Hand ein. Warten Sie auf den Signalton, dann navigieren Sie in das zweite Eingabefeld. Scannen Sie jetzt bitte die Buch-ID des Buches oder geben Sie diese per Hand ein. **Achtung!** Bitte scannen Sie den von der Schule eingeklebten Barcode und nicht den Barcode der auf dem Buch vom Verlag her gedruckt wurde. Warten Sie auf den Signalton und bestätigen Sie die Daten in dem Sie auf **Ausleihen** drücken.
 
 ### Ein Buch zurückgeben
 
-Um ein Buch zurückzugeben wählen Sie im Hauptmenü die zweite Registerkarte, "Zurückgeben" aus. Navigieren Sie ihren Mauszeiger in das obere Eingabefeld und klicken Sie um eine Eingabe durchzuführen. Nun scannen Sie mit dem Barcodescanner den Barcode der dem betreffenden Schüler zugeordnet ist oder geben sie dessen Schüler-ID per Hand ein. Warten Sie auf den Signalton, dann navigieren Sie in das zweite Eingabefeld. Scannen Sie jetzt bitte die Buch-ID des Buches oder geben Sie diese per Hand ein. **Achtung!** Bitte scannen Sie den von der Schule eingeklebten Barcode und nicht den Barcode der auf dem Buch vom Verlag her gedruckt wurde. Warten Sie auf den Signalton. Bitte geben Sie zu letzt noch den Zustand des Buches mit dem Schieberegler an. Der Zustand soll in Schulnoten angegeben werden, wobei 1 dem besten Zustand ("wie neu") entspricht und 5 heißt, dass das Buch aussortiert werden soll. Bestätigen Sie ihre Angaben indem Sie auf **Zurückgeben** drücken.
+Um ein Buch zurückzugeben wählen Sie im Hauptmenü die zweite Registerkarte, **"Zurückgeben"** aus. Navigieren Sie ihren Mauszeiger in das obere Eingabefeld und klicken Sie um eine Eingabe durchzuführen. Nun scannen Sie mit dem Barcodescanner den Barcode der dem betreffenden Schüler zugeordnet ist oder geben sie dessen Schüler-ID per Hand ein. Warten Sie auf den Signalton, dann navigieren Sie in das zweite Eingabefeld. Scannen Sie jetzt bitte die Buch-ID des Buches oder geben Sie diese per Hand ein. **Achtung!** Bitte scannen Sie den von der Schule eingeklebten Barcode und nicht den Barcode der auf dem Buch vom Verlag her gedruckt wurde. Warten Sie auf den Signalton. Bitte geben Sie zu letzt noch den Zustand des Buches mit dem Schieberegler an. Der Zustand soll in Schulnoten angegeben werden, wobei 1 dem besten Zustand ("wie neu") entspricht und 5 heißt, dass das Buch aussortiert werden soll. Bestätigen Sie ihre Angaben indem Sie auf **Zurückgeben** drücken.
 
 ### Neue Bücher in das System eintragen
 
-Wenn Sie eine Reihe neu gekaufter Bücher in das System einpflegen wollen, wählen Sie bitte im Hauptmenü die 3. Registerkarte "Einpflegen" aus. Geben Sie im obersten Eingabefeld den Namen des Buches ein. Bitte geben Sie ihn in dieser Form an: "Name Klasse, Verlag".
+Wenn Sie eine Reihe neu gekaufter Bücher in das System einpflegen wollen, wählen Sie bitte im Hauptmenü die 3. Registerkarte **"Einpflegen"** aus. Geben Sie im obersten Eingabefeld den Namen des Buches ein. Bitte geben Sie ihn in dieser Form an: "Name Klasse, Verlag".
 
 Tragen Sie im 2. Eingabefeld die ISBN des Buches ein. Diese befindet sich üblicherweise auf dem Buchrücken. Bitte tragen Sie hier 13 Ziffern ein (ignorieren sie Leerzeichen und Bindestriche).
 
@@ -22,11 +22,11 @@ Nun geben Sie die einzupflegende Anzahl des Buchtyps ein. Wollen Sie also für e
 * Fach: Mathematik
 * Anzahl: 30
 
-Dann bestätigen Sie ihre Auswahl mit "Zur Druckwarteschlange hinzufügen" um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Diese können Sie wie folgt ausdrucken.
+Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Diese können Sie wie folgt ausdrucken.
 
 ## Druckfunktion
 
-Öffnen Sie den Tab "Druckauftrag". Hier können Sie die gesamte Druckwarteschlange drucken in dem Sie auf den entsprechenden Knopf drücken. Im unteren Feld wird ihnen angezeigt welche Druckaufträge sich momentan in der Warteschlange befinden.
+Öffnen Sie den Tab **"Druckauftrag"**. Hier können Sie die gesamte Druckwarteschlange drucken in dem Sie auf den entsprechenden Knopf drücken. Im unteren Feld wird ihnen angezeigt welche Druckaufträge sich momentan in der Warteschlange befinden.
 
 # Informationen betrachten und verändern
 
@@ -37,7 +37,7 @@ Dann bestätigen Sie ihre Auswahl mit "Zur Druckwarteschlange hinzufügen" um di
 ### Buchtypen
 
 Im Tab Buchtyp können Sie Buchtypen anzeigen und verändern. Alle Bücher sind nach ihrer ISBN in Buchtypen gruppiert. Ein Buchtyp ist im Prinzip eine Buchklasse, die mehrere gleiche Bücher enthält. Wenn Sie also ein Mathematikbuch der selben Auflage 30 mal kaufen, so ist der Buchtyp dann dieses Mathebuch.
-Wenn Sie die Daten eines Buchtyps anzeigen wollen, müssen Sie zunächst die ISBN eines der Bücher eingeben, dann drücken Sie auf "Buchtyp anzeigen". Jetzt werden ihnen auch der Buchname und das zugehörige Fach angezeigt. Diese beiden Felder können Sie bearbeiten und anschließend durch klicken auf "Daten verändern" speichern.
+Wenn Sie die Daten eines Buchtyps anzeigen wollen, müssen Sie zunächst die ISBN eines der Bücher eingeben, dann drücken Sie auf "Buchtyp anzeigen". Jetzt werden ihnen auch der Buchname und das zugehörige Fach angezeigt. Diese beiden Felder können Sie bearbeiten und anschließend durch klicken auf **"Daten verändern"** speichern.
 
 ### Ausleihbeziehungen
 
@@ -45,4 +45,4 @@ Wenn Sie die Daten eines Buchtyps anzeigen wollen, müssen Sie zunächst die ISB
 
 Der Administrationsbereich dient der Verwaltung der Datenbank. Sollten Sie Zugang zum Administrator-Passwort erhalten haben, so können Sie dieses im Eingabefeld eintragen. Wenn sie auf den Anmeldeknopf drücken haben Sie Zugriff auf erweiterte Funktionalität wie das Bearbeiten von Schülerdaten.
 
-Außerdem sehen Sie auf dieser Seite ob eine Verbindung mit der Datenbank hergestellt worden ist Ist dies nicht der Fall wenden Sie sich Bitte an den zuständigen Systemadministrator.
+Außerdem sehen Sie auf dieser Seite ob eine Verbindung mit der Datenbank hergestellt werden konnte. Ist dies nicht der Fall wenden Sie sich Bitte an den zuständigen Systemadministrator.
