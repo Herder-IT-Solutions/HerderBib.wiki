@@ -7,6 +7,6 @@ Sind Sie auf der Suche nach einer [[Bedienungsanleitung]]?
 
 Sind Sie auf einen kryptischen [[Fehler]] gestoßen?
 
-## Mitarbeiter
+## Entwickler
 
 Wie habe ich Zugriff auf [[Git vom Schulnetzwerk]] aus?
