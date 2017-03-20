@@ -11,3 +11,5 @@ Sind Sie auf einen kryptischen [[Fehler]] gestoßen?
 
 [[Dokumentation]] des Quellcodes.
 
+Wie habe ich Zugriff auf [[Git vom Schulnetzwerk]] aus?
+
