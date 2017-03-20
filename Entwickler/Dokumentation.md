@@ -17,7 +17,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
 
-## DBmanagement
+## Management-Klasse
 
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
@@ -32,7 +32,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Erweiterbarkeit
 - Rechte/Funktion von Adminzugang
 
-## Barcodegenerator
+## Barcode-Generator
 
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
