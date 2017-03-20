@@ -1,13 +1,13 @@
 # Grundfunktionen
-### Ein Buch ausleihen
+## Ein Buch ausleihen
 
 Um ein Buch auszuleihen wählen Sie im Hauptmenü die erste Registerkarte, **"Ausleihen"** aus. Navigieren Sie ihren Mauszeiger in das obere Eingabefeld und klicken Sie um eine Eingabe durchzuführen. Nun scannen Sie mit dem Barcodescanner den Barcode der dem betreffenden Schüler zugeordnet ist oder geben Sie dessen Schüler-ID per Hand ein. Warten Sie auf den Signalton, dann navigieren Sie in das zweite Eingabefeld. Scannen Sie jetzt bitte die Buch-ID des Buches oder geben Sie diese per Hand ein. **Achtung!** Bitte scannen Sie den von der Schule eingeklebten Barcode und nicht den Barcode der auf dem Buch vom Verlag her gedruckt wurde. Warten Sie auf den Signalton und bestätigen Sie die Daten in dem Sie auf **Ausleihen** drücken.
 
-### Ein Buch zurückgeben
+## Ein Buch zurückgeben
 
 Um ein Buch zurückzugeben wählen Sie im Hauptmenü die zweite Registerkarte, **"Zurückgeben"** aus. Navigieren Sie ihren Mauszeiger in das obere Eingabefeld und klicken Sie um eine Eingabe durchzuführen. Nun scannen Sie mit dem Barcodescanner den Barcode der dem betreffenden Schüler zugeordnet ist oder geben sie dessen Schüler-ID per Hand ein. Warten Sie auf den Signalton, dann navigieren Sie in das zweite Eingabefeld. Scannen Sie jetzt bitte die Buch-ID des Buches oder geben Sie diese per Hand ein. **Achtung!** Bitte scannen Sie den von der Schule eingeklebten Barcode und nicht den Barcode der auf dem Buch vom Verlag her gedruckt wurde. Warten Sie auf den Signalton. Bitte geben Sie zu letzt noch den Zustand des Buches mit dem Schieberegler an. Der Zustand soll in Schulnoten angegeben werden, wobei 1 dem besten Zustand ("wie neu") entspricht und 5 heißt, dass das Buch aussortiert werden soll. Bestätigen Sie ihre Angaben indem Sie auf **Zurückgeben** drücken.
 
-### Neue Bücher in das System eintragen
+## Neue Bücher in das System eintragen
 
 Wenn Sie eine Reihe neu gekaufter Bücher in das System einpflegen wollen, wählen Sie bitte im Hauptmenü die 3. Registerkarte **"Einpflegen"** aus. Geben Sie im obersten Eingabefeld den Namen des Buches ein. Bitte geben Sie ihn in dieser Form an: "Name Klasse, Verlag".
 
@@ -30,18 +30,18 @@ Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** u
 
 # Informationen betrachten und verändern
 
-### Schüler
+## Schüler
 
-### Bücher
+## Bücher
 
-### Buchtypen
+## Buchtypen
 
 Im Tab Buchtyp können Sie Buchtypen anzeigen und verändern. Alle Bücher sind nach ihrer ISBN in Buchtypen gruppiert. Ein Buchtyp ist im Prinzip eine Buchklasse, die mehrere gleiche Bücher enthält. Wenn Sie also ein Mathematikbuch der selben Auflage 30 mal kaufen, so ist der Buchtyp dann dieses Mathebuch.
 Wenn Sie die Daten eines Buchtyps anzeigen wollen, müssen Sie zunächst die ISBN eines der Bücher eingeben, dann drücken Sie auf "Buchtyp anzeigen". Jetzt werden ihnen auch der Buchname und das zugehörige Fach angezeigt. Diese beiden Felder können Sie bearbeiten und anschließend durch klicken auf **"Daten verändern"** speichern.
 
-### Ausleihbeziehungen
+## Ausleihbeziehungen
 
-### Administration
+## Administration
 
 Der Administrationsbereich dient der Verwaltung der Datenbank. Sollten Sie Zugang zum Administrator-Passwort erhalten haben, so können Sie dieses im Eingabefeld eintragen. Wenn sie auf den Anmeldeknopf drücken haben Sie Zugriff auf erweiterte Funktionalität wie das Bearbeiten von Schülerdaten.
 
