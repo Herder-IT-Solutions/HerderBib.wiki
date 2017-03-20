@@ -17,12 +17,12 @@ Wählen Sie auch das Fach des Buches aus der Liste aus.
 
 Nun geben Sie die einzupflegende Anzahl des Buchtyps ein. Wollen Sie also für eine Klasse von 30 Schülern einen neuen Satz Bücher in das System "einpflegen", tätigen sie die Eingaben wie in folgendem Beispiel:
 
-* Name: Rechnen & Messen 5/6, Cornelsen
+* Name: Standardtrainer Mathematik 5/6
 * ISBN: 9783123456789
 * Fach: Mathematik
 * Anzahl: 30
 
-Fügen Sie dem Titel bei Bedarf auch die Auflage hinzu. Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Es werden der angegebenen Anzahl entsprechend einmalige IDs in Form von Barcodes für die neuen Bücher generiert. Diese können Sie wie folgt ausdrucken.
+Fügen Sie dem Namen bei Bedarf auch die Auflage hinzu. Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Es werden der angegebenen Anzahl entsprechend einmalige IDs in Form von Barcodes zum einkleben in die neuen Bücher generiert. Diese können Sie wie folgt ausdrucken.
 
 ## Druckfunktion
 
