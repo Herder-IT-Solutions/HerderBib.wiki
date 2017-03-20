@@ -1,5 +1,5 @@
 # Fehler Codes
-* Fehler 1: Die ISBN die beim "Einpflegen" eingegeben wurde, konnte nicht erkannt werden. Erkannt werden nur gültige ISBN-13 Nummern mit richtiger [Prüfziffer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#Formeln_zur_Berechnung_der_Pr.C3.BCfziffer).
+* **Fehler 1:** Die ISBN die beim "Einpflegen" eingegeben wurde, konnte nicht erkannt werden. Erkannt werden nur gültige ISBN-13 Nummern mit richtiger [Prüfziffer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#Formeln_zur_Berechnung_der_Pr.C3.BCfziffer).
 * Fehler 2: Die ISBN die beim "Einpflegen" eingegeben wurde, ist zu kurz oder zu lang, Sie muss 13 Ziffern lang sein.
 * Fehler 3: Eine der Daten die eingegeben wurden entsprechen nicht dem vorgegebenen Format, beispielsweise sind Felder lehr oder statt Zahlen Buchstaben.
 * Fehler 4: Die eingegebene ISBN ist keinem Buchtyp zugeordnet.
