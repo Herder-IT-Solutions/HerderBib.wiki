@@ -5,7 +5,7 @@ Dieses Wiki ist für:
 
 Sind Sie auf der Suche nach einer [[Bedienungsanleitung]]?
 
-Sind Sie auf eine [[Fehlermelmeldung]] gestoßen?
+Sind Sie auf eine [[Fehlermeldung]] gestoßen?
 
 ## Entwickler
 
