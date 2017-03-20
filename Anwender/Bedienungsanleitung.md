@@ -22,7 +22,7 @@ Nun geben Sie die einzupflegende Anzahl des Buchtyps ein. Wollen Sie also für e
 * Fach: Mathematik
 * Anzahl: 30
 
-Fügen Sie dem Titel bei Bedarf auch die Auflage hinzu. Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Diese können Sie wie folgt ausdrucken.
+Fügen Sie dem Titel bei Bedarf auch die Auflage hinzu. Dann bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufügen"** um die Bücher in die Datenbank aufzunehmen und parallel die Barcodes zu generieren. Es werden der angegebenen Anzahl entsprechend einmalige IDs in Form von Barcodes für die neuen Bücher generiert. Diese können Sie wie folgt ausdrucken.
 
 ## Druckfunktion
 
