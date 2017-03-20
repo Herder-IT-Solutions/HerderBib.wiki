@@ -12,7 +12,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
-- Erweiterbarkeit
+- Erweiterbarkeit --> zb.: wie würde man neue Attribute einführen um auch nach Verlag und Autor sortieren zu können? 
 
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
