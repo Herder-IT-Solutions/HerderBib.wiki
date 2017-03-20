@@ -10,4 +10,4 @@ Sind Sie auf einen kryptischen [[Fehler]] gestoßen?
 ## Entwickler
 
 [[Dokumentation]] des Quellcodes.
-Wie habe ich Zugriff auf [[Git vom Schulnetzwerk]] aus?
+
