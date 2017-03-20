@@ -1,4 +1,4 @@
-[Ein Buch ausleihen](./Bedienungsanleitung#ein-Buch-ausleihen)
+[Ein Buch ausleihen](./Bedienungsanleitung#ein-buch-ausleihen)
 
 [Ein Buch zurückgeben](./Bedienungsanleitung#Ein-Buch-zurückgeben)
 
