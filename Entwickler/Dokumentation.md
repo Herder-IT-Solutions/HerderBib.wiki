@@ -6,6 +6,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Wartbarkeit
 - Erweiterbarkeit
 - Was ein SysAdmin wissen sollte...
+- Testwerte in der Datenbank
 
 ## Datenbank
 
