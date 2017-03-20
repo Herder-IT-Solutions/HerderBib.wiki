@@ -1,7 +1,7 @@
-[Übersicht](./Dokumentation#Übersicht)
+[Übersicht](./Dokumentation#übersicht)
 
-[Datenbank](./Dokumentation#Datenbank)
+[Datenbank](./Dokumentation#datenbank)
 
-[DBmanagement](./Dokumentation#DBmanagement)
+[DBmanagement](./Dokumentation#dbmanagement)
 
-[GUI](./Dokumentation#GUI)
+[GUI](./Dokumentation#gui)
