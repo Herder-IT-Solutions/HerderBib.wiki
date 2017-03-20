@@ -2,8 +2,7 @@
 Hier soll eine technische Dokumentation des Codes folgen.
 
 ## Übersicht
-- Modularisierung/Strukturierung
-    Umsetzung von Model-View-Controller
+- Modularisierung/Strukturierung --> Umsetzung von Model-View-Controller
 - Wartbarkeit
 - Erweiterbarkeit
 
