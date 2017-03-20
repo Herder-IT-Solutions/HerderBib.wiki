@@ -1,17 +1,17 @@
 [Ein Buch ausleihen](./Bedienungsanleitung#ein-buch-ausleihen)
 
-[Ein Buch zurückgeben](./Bedienungsanleitung#Ein-Buch-zurückgeben)
+[Ein Buch zurückgeben](./Bedienungsanleitung#ein-buch-zurückgeben)
 
-[Neue Bücher in das System eintragen](./Bedienungsanleitung#Neue-Bücher-in-das-System-eintragen)
+[Neue Bücher in das System eintragen](./Bedienungsanleitung#neue-bücher-in-das-system-eintragen)
 
 [Druckfunktion](./Bedienungsanleitung#druckfunktion)
 
-[Schüler](./Bedienungsanleitung#Schüler)
+[Schüler](./Bedienungsanleitung#schüler)
 
-[Bücher](./Bedienungsanleitung#Bücher)
+[Bücher](./Bedienungsanleitung#bücher)
 
-[Buchtypen](./Bedienungsanleitung#Buchtypen)
+[Buchtypen](./Bedienungsanleitung#buchtypen)
 
-[Ausleihbeziehungen](./Bedienungsanleitung#Ausleihbeziehungen)
+[Ausleihbeziehungen](./Bedienungsanleitung#ausleihbeziehungen)
 
-[Administration](./Bedienungsanleitung#Administration)
+[Administration](./Bedienungsanleitung#administration)
