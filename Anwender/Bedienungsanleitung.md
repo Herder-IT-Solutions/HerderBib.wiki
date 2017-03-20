@@ -17,7 +17,7 @@ Wählen Sie auch das Fach des Buches aus der Liste aus.
 
 Nun geben Sie die einzupflegende Anzahl des Buchtyps ein. Wollen Sie also für eine Klasse von 30 Schülern einen neuen Satz Bücher in das System "einpflegen", tätigen sie die Eingaben wie in folgendem Beispiel:
 
-* Name: Cornelson Standardtrainer Mathematik 5/6
+* Name: Standardtrainer Mathematik 5/6, Cornelson 
 * ISBN: 9783060039654
 * Fach: Mathematik
 * Anzahl: 30
