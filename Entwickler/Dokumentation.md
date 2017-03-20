@@ -23,6 +23,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Erweiterbarkeit
 - Einpflegen von Schülerdaten per CSV
+- Übergabe von Ausleihbeziehungen als CSV an GUI
 
 ## GUI
 
