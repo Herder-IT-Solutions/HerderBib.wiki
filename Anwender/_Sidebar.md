@@ -6,7 +6,7 @@
 
 [Druckfunktion](./Druckfunktion)
 
-[Schüler](./Schüler)
+[Schüler](#Schüler)
 
 [Bücher](./Bücher)
 
