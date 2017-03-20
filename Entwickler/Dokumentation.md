@@ -32,7 +32,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Erweiterbarkeit
 - Rechte/Funktion von Adminzugang
 
-## Barcodegenerierung
+## Barcodegenerator
 
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
