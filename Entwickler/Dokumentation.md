@@ -5,9 +5,25 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Modularisierung/Strukturierung --> Umsetzung von Model-View-Controller
 - Wartbarkeit
 - Erweiterbarkeit
+- Was ein SysAdmin wissen sollte...
 
 ## Datenbank
 
+- Aufbau/Struktur
+- Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
+- Erweiterbarkeit
+
+
 ## DBmanagement
 
+- Aufbau/Struktur
+- Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
+- Erweiterbarkeit
+- Einpflegen von Schülerdaten per CSV
+
 ## GUI
+
+- Aufbau/Struktur (high level) --> z.B. kurze erklärung der Namens-Logik von Elementen
+- Wie findet man sich im code zurecht(wie sind comments, so es denn welche gibt, zu interpretieren)
+- Erweiterbarkeit
+- Rechte/Funktion von Adminzugang
