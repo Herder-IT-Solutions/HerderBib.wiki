@@ -6,4 +6,4 @@
 
 [GUI](./Dokumentation#gui)
 
-[Barcodegenerierung](./Dokumentation#Barcodegenerierung)
+[Barcodegenerierung](./Dokumentation#barcodegenerierung)
