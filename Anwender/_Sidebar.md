@@ -4,7 +4,7 @@
 
 [Neue Bücher in das System eintragen](./Neue-Bücher-in-das-System-eintragen)
 
-[Druckfunktion](./Druckfunktion)
+[Druckfunktion](https://github.com/Herder-IT-Solutions/HerderBib/wiki/Bedienungsanleitung#druckfunktion)
 
 [Schüler](#Schüler)
 
