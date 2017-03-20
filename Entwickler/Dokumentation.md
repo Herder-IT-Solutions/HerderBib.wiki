@@ -24,6 +24,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Erweiterbarkeit
 - Einpflegen von Schülerdaten per CSV
 - Übergabe von Ausleihbeziehungen als CSV an GUI
+- Generierung von IDs --> Prüfziffern erklären --> unterschied Schüler- und Buch-ID
 
 ## GUI
 
