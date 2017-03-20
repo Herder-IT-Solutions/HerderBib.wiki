@@ -1,3 +1,12 @@
+# Grundlagen
+
+## ISBN und IDs
+- was wo wie sind ISBNs
+- welche Rolle spielen IDs
+- Unterschied: Schüler- und Buch-IDs
+
+
+
 # Grundfunktionen
 ## Ein Buch ausleihen
 
