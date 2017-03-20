@@ -13,6 +13,8 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Erweiterbarkeit
 
+![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
+
 
 ## DBmanagement
 
