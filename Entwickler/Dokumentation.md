@@ -10,7 +10,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - unterschied Schüler- und Buch-ID
 
 ## Datenbank
-# Model
+### Model
 
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
@@ -21,7 +21,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 
 
 ## Management-Klasse
-# Controller
+### Controller
 
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
@@ -32,7 +32,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## GUI
-#View / Controller
+### View / Controller
 - Aufbau/Struktur (high level) --> z.B. kurze erklärung der Namens-Logik von Elementen
 - Wie findet man sich im code zurecht(wie sind comments, so es denn welche gibt, zu interpretieren)
 - Erweiterbarkeit
@@ -40,7 +40,7 @@ Hier soll eine technische Dokumentation des Codes folgen.
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## Barcode-Generator
-# MVC???
+### MVC???
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Anpassbarkeit --> zb. an andere Drucker, andere Papiertypen etc.
