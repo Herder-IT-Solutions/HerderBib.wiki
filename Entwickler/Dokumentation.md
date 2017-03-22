@@ -2,6 +2,24 @@
 Hier soll eine technische Dokumentation des Codes folgen.
 
 ## Übersicht
+
+Das Projekt wurde mithilfe von vier mehr oder weniger unabhängigen Entwicklerteams realisiert. Jedes Team hat sich einem anderen Programmteil gewidmet. Die „Datenbankengruppe“ verwaltet die Unit „DBConnection" und setzt das grundsätzliche Datenbankenmodell um und stellt Funktionen zur Datenabfrage und Manipulation zur Verfügung. Im MVC-Modell würde man ihr die Funktion des „Modells" zuweisen
+
+Die „GUI-Gruppe“ ist zuständig für die Unit „gui“ und somit für die Lazarus Form, den für den Nutzer sichtbaren Teil. Der Name ergibt sich aus dem englischen Graphical User Interface, was eine geläufige Bezeichnung für Benutzeroberflächen ist. Sie stellt Datensätze aus der Datenbank anschaulich dar, lässt den Nutzer Daten manipulieren und sendet diese Nutzerinteraktionen mehr oder weniger direkt an die „Management“ Gruppe. Der GUI fällt einerseits die traditionelle Aufgabe des „Views“ zu, da sie aber auch schon viele Nutzereingaben interpretiert, übernimmt sie teilweise Aufgaben, die ursprünglich in die Zuständigkeit des s.g. „Controllers“ fallen.
+
+Die Management Gruppe (uManagement Unit) bildet das Bindeglied zwischen View und Management, in dem es die Anfragen der GUI entgegennimmt, an DBConnection weiterleitet und gegebenenfalls von dieser wieder Daten an die GUI gibt, damit sie dargestellt werden können. Management übernimmt außerdem die Erstellung der 8-stelligen Schüler- und Buch-IDs samt Prüfziffer und das einpflegen neuer Schülerdatensätze in die Datenbank per CSV-Dateiformat, beides Aufgaben die von der GUI unabhängig sein sollten. Sie lässt sich anhand des MVC-Modells am ehesten als Controller-Gruppe einordnen.
+
+Ebenso als eigenständige Einheit sind die Generierung und der Druck von Schüler- bzw. Buch-Barcodes angelegt. Dies wird in der Unit „uBarcodePrint“ umgesetzt. Sie übernimmt alle Aufgaben, die von dem Nutzerbefehl „Barcodes-Drucken“ und der damit verbundenen Übergabe einer „Druckwarteschlange“ , die von der GUI aggregiert wurde bis zum Druck mehrere Barcodes auf ein dafür vorgesehenes Papier mit Klebebeschichtung.
+
+Diese Modularisierung ermöglicht es all diese Programmteile möglichst unabhängig voneinander warten und auch erweitern zu können. Naturgemäß sind View und Controller immer noch abhängig vom Modell, dessen Änderungen also immer auch Auswirkung auf das restliche Programm haben. Jedoch können komplett neue Nutzeroberflächen gestaltet werden, ohne das Modell zu beeinträchtigen. 
+Ebenso ist eine Veränderung der Barcode-Logik denkbar oder sogar eine Umstellung auf QR-Codes, ohne den restlichen Code groß ändern zu müssen.
+
+Kommentierung des Codes…
+
+Warum Lazarus???????
+
+
+
 - Modularisierung/Strukturierung --> Umsetzung von Model-View-Controller, wo ist es anders umgesetzt
 - Wartbarkeit (gibt es redundanzen)?
 - Erweiterbarkeit
