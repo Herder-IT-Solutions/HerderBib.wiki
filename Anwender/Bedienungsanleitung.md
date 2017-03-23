@@ -45,7 +45,11 @@ Zum Schluss bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufüg
 
 Bitte geben Sie die Schüler-ID-Nummer in das Feld **ID-Nummer** ein und drücken Sie auf **Schüler anzeigen**. Jetzt werden ihnen zu diesem Schüler auch alle weiteren Daten, wie Name oder Klasse angezeigt.
 Nun können Sie auche ein Barcode für den Schüler drucken, indem Sie auf **Strichcode in Druckwarteschlange** drücken. damit wird der Barcode der Druckwarteschlange hinzugefügt und wird gedruckt, sobald im Tab **Druckauftrag**, dieser bestätigt wird.
+
+Als Administrator können Sie außerdem die Daten eines Schülers verändern, indem Sie, nachdem Sie auf **Schüler anzeigen** gedrückt haben, die Textfelder bearbeiten. Beachten Sie hierbei, dass Sie die ID-Nummer nicht verändern können. Drücken Sie auf **Daten verändern** um die Änderungen abzuschließen.
 ## Bücher
+
+Daten eines Buches können Sie bearbeiten, indem Sie die Buchidentifikationsnummer, die jedes Buch einzigartig hat eingeben und auf **Buch anzeigen** drücken. Nun können Sie den Gebrauchszustand des Buches ändern, er wird in Schulnoten angegeben. Speichern Sie ihre Änderung indem Sie auf **Daten verändern** klicken. Beachten Sie, dass Sie die ID-Nummer nicht verändern können. Wenn Sie dieses Buch komplett aus den vorhanden Büchern entfernen wollen, drücken Sie auf **Buch löschen**.
 
 ## Buchtypen
 
@@ -53,6 +57,8 @@ Im Tab Buchtyp können Sie Buchtypen anzeigen und verändern. Alle Bücher sind 
 Wenn Sie die Daten eines Buchtyps anzeigen wollen, müssen Sie zunächst die ISBN eines der Bücher eingeben, dann drücken Sie auf "Buchtyp anzeigen". Jetzt werden ihnen auch der Buchname und das zugehörige Fach angezeigt. Diese beiden Felder können Sie bearbeiten und anschließend durch klicken auf **"Daten verändern"** speichern.
 
 ## Ausleihbeziehungen
+
+Dieses Feature wird in Kürze fertiggestellt.
 
 ## Administration
 
