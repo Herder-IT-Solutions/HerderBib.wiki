@@ -282,7 +282,7 @@ Eintäge manuell bearbeitet werden.
 Die IDs der Schüler werden gleich den IDs der Bücher generiert. Zunächst wird bei beiden ID-Arten eine zufällige Zahl (für Bücher zwischen 300001 und 800001, für Schüler zwischen 100000 und 300000) erstellt. Da für den verwendeten Strichcode die letzte Ziffer eine Prüfziffer sein muss, wird diese berechnet und hinten an die vorher generierte Zahl angehängt.
 
 Prüfzifferberechnung:
-Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen addiert und dann mit drei multipliziert, dazu werden alle Zahlen auf den geraden Ziffernpositionen addiert. Von dieser Summe wird der Mod10 genommen. Diese Zahl (0-10) -10 ist dann die Prüfziffer.
+Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen addiert und dann mit drei multipliziert, dazu werden alle Zahlen auf den geraden Ziffernpositionen addiert. Von dieser Summe wird der Mod10 genommen und dieser Wert wiederum von der natürlichen Zahl 10 abgezogen. So entsteht eine einstellige Prüfziffer.
 Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann ist die Prüfziffer 0.
 
 Zurechtfinden in der Unit:
