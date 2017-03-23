@@ -20,16 +20,6 @@ Es war die Absicht des Entwicklerteams den Quellcode nachvollziehbar zu Struktur
 
 **Hinweis:** Das Projekt lässt sich sowohl auf 32Bit als auch 64Bit Maschinen mit Lazarus kompilieren, jedoch wird erfahrungsgemäß eine 32Bit Version von Lazarus selbst benötigt, um ein problemloses Arbeiten mit dem Projekt zu ermöglichen.
 
-Warum Lazarus???????
-
-
-
-- Modularisierung/Strukturierung --> Umsetzung von Model-View-Controller, wo ist es anders umgesetzt
-- Wartbarkeit (gibt es redundanzen)?
-- Erweiterbarkeit
-- Was ein SysAdmin wissen sollte...
-- Testwerte in der Datenbank
-
 ## Datenbank
 ### "Model"
 
