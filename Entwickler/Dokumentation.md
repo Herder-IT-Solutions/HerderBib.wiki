@@ -71,22 +71,21 @@ type
   ArrayOfRentals = array of TRental;
   ArrayOfBooks = array of TBook;
   ArrayOfBooktypes = array of TBooktype;
-```
 
-  `///////////////////////////////////////////////////////////`
-  `//         Notes for use of TDBConnection                //`
-  `//                                                       //`
-  `//  You can call every function below, but you need to   //`
-  `//  check if there were any errors by checking that the  //`
-  `//  result of TDBConnection.getError function is NIL.    //`
-  `//                                                       //`
-  `///////////////////////////////////////////////////////////`
+  ///////////////////////////////////////////////////////////
+  //         Notes for use of TDBConnection                //
+  //                                                       //
+  //  You can call every function below, but you need to   //
+  //  check if there were any errors by checking that the  //
+  //  result of TDBConnection.getError function is NIL.    //
+  //                                                       //
+  ///////////////////////////////////////////////////////////
 
-  `TDBConnection = class`
-  `public`
-    `/////////////////////////////////////////////////////////`
-    `//             STUDENT                                 //`
-    `/////////////////////////////////////////////////////////`
+  TDBConnection = class
+  public
+    /////////////////////////////////////////////////////////
+    //             STUDENT                                 //
+    /////////////////////////////////////////////////////////
 
     // Returns an array of all students
     // result: array of student objects
@@ -142,6 +141,7 @@ type
     // parameter: student object
     // result: TRUE on success
     function deleteStudent(var student: TStudent): boolean;
+
 
     /////////////////////////////////////////////////////////
     //             RENTAL                                  //
@@ -254,7 +254,7 @@ type
     SQLTransaction: TSQLTransaction;
     DBError: Exception;
   end;
-`
+```
 
 
 ## Management-Klasse
