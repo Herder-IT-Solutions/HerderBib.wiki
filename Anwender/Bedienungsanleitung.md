@@ -2,7 +2,7 @@
 
 ## ISBN und IDs
 
-Die ISBN (englisch International Standard Book Number) ist eine Nummer[1] zur eindeutigen Kennzeichnung von Büchern (_aus Wikipedia, der freien Enzyklopädie_). Wenn Sie im Programm also nach der ISBN gefragt werden ist die Buchnummer die auf dem Buch, sowohl las Barcode als auch als Nummer abgedruckt ist, gemeint.
+Die ISBN (englisch International Standard Book Number) ist eine Nummer zur eindeutigen Kennzeichnung von Büchern (_aus Wikipedia, der freien Enzyklopädie_). Wenn Sie im Programm also nach der ISBN gefragt werden ist die Buchnummer die auf dem Buch, sowohl las Barcode als auch als Nummer abgedruckt ist, gemeint.
 Im Programm können aber auch eigene Barcodes generiert werden. Diese Barcodes geben die Buchnummer oder die Schülernummer an, damit lässt sich jedem vorhandenen Buch und jedem Schüler eine Nummer zuordnen.
 
 # Grundfunktionen
