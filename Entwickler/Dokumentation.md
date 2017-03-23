@@ -288,6 +288,7 @@ Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen a
 Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann ist die Prüfziffer 0.
 
 Zurechtfinden in der Unit:
+
 Die Funktionen der Unit sind alphabetisch gegliedert in die Kategorien Book, Booktype, Rental, Student.
 Im Interface steht jede Funktion mit umfassender Erläuterung zur Funktion, den Parameter und den Rückgabewerte.
 Auch die Funktionen in der Implementation sind unter den Gliederungspunkten alphabetisch sortiert. 
