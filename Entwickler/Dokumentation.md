@@ -250,9 +250,8 @@ type
 ### Erweiterung um weitere Datenbankfelder
 Bsp. student
 1. Entitätsklasse `student` bearbeiten, um lokale Variable und Getter/Setter ergänzen, die Bedingungen für die Datenbank (Bsp. not NULL) prüfen
-2. `TDBConnection` bearbeiten, und zwar
-* In der `TDBConnection.setStudentFields`-Funktion analog zu den anderen Datenbankfeldern die Umsetzung zwischen SQL-Abfrage und Modellierung per `student`-Klasse ergänzen. Diese Funktionen überträgt Werte aus dem Ergebnis der Datenbankabfrage in Delphi-Objekte.
-* Die  `TDBConnection.updateInsertStudent`-Funktion analog zu den anderen Datenbankfeldern und genau entgegengesetzt zur `TDBConnection.setStudentFields`-Funktion ergänzen. Falls das Datenbankfeld NULL sein darf, einen Null-Check wie beim Datenbankfeld `birth` durchführen, um das Feld im SQLQuery mit der `Clear`-Funktion auf NULL zu setzen. Diese Funktion überträgt Werte aus Delphi-Objekten in die Datenbank. Dabei wird anhand der ID (existiert/existiert nicht) automatisch entschieden, ob ein neuer Datensatz eingefügt oder ein bestehender geändert werden muss.
+2. In der `TDBConnection.setStudentFields`-Funktion analog zu den anderen Datenbankfeldern die Umsetzung zwischen SQL-Abfrage und Modellierung per `student`-Klasse ergänzen. Diese Funktionen überträgt Werte aus dem Ergebnis der Datenbankabfrage in Delphi-Objekte.
+3. Die  `TDBConnection.updateInsertStudent`-Funktion analog zu den anderen Datenbankfeldern und genau entgegengesetzt zur `TDBConnection.setStudentFields`-Funktion ergänzen. Falls das Datenbankfeld NULL sein darf, einen Null-Check wie beim Datenbankfeld `birth` durchführen, um das Feld im SQLQuery mit der `Clear`-Funktion auf NULL zu setzen. Diese Funktion überträgt Werte aus Delphi-Objekten in die Datenbank. Dabei wird anhand der ID (existiert/existiert nicht) automatisch entschieden, ob ein neuer Datensatz eingefügt oder ein bestehender geändert werden muss.
 
 Alle Funktionen sind ausreichend kommentiert.
 
