@@ -24,8 +24,6 @@ Es war die Absicht des Entwicklerteams den Quellcode nachvollziehbar zu Struktur
 ### "Model"
 
 TODOs:
-- Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
-- Erweiterbarkeit --> zb.: wie würde man neue Attribute einführen um auch nach Verlag und Autor sortieren zu können?.
 
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
@@ -252,9 +250,9 @@ type
 ### Erweiterung um weitere Datenbankfelder
 Bsp. student
 1. Entitätsklasse `student` bearbeiten, um lokale Variable und Getter/Setter ergänzen, die Bedingungen für die Datenbank (Bsp. not NULL) prüfen
-2. TDBConnection bearbeiten, und zwar
-2.1 In der `TDBConnection.setStudentFields`-Funktion analog zu den anderen Datenbankfeldern die Umsetzung zwischen SQL-Abfrage und Modellierung per `student`-Klasse ergänzen
-2.2 Die  `TDBConnection.updateInsertStudent`-Funktion analog zu den anderen Datenbankfeldern und genau entgegengesetzt zur `TDBConnection.setStudentFields`-Funktion ergänzen. Falls das Datenbankfeld NULL sein darf, einen Null-Check wie beim Datenbankfeld `birth` durchführen, um das Feld im SQLQuery mit der `Clear`-Funktion auf NULL zu setzen.
+2. `TDBConnection` bearbeiten, und zwar
+* In der `TDBConnection.setStudentFields`-Funktion analog zu den anderen Datenbankfeldern die Umsetzung zwischen SQL-Abfrage und Modellierung per `student`-Klasse ergänzen
+* Die  `TDBConnection.updateInsertStudent`-Funktion analog zu den anderen Datenbankfeldern und genau entgegengesetzt zur `TDBConnection.setStudentFields`-Funktion ergänzen. Falls das Datenbankfeld NULL sein darf, einen Null-Check wie beim Datenbankfeld `birth` durchführen, um das Feld im SQLQuery mit der `Clear`-Funktion auf NULL zu setzen.
 
 Alle Funktionen sind ausreichend kommentiert.
 
