@@ -255,6 +255,9 @@ Bsp. student
 
 Alle Funktionen sind ausreichend kommentiert.
 
+### SQL-Injection
+Mittels SQL-Injection kann die Kontrolle über Datenbank durch manipulierte Textfeldeingaben übernommen werden. Obwohl sich der anrichtbare Schaden mangels Netzwerkanbindung der Datenbank in Grenzen hält, werden in Zukunft Textfeldeingaben geprüft und SQL-Injections vorgebeugt werden.
+
 
 ## Management-Klasse
 ### "Controller"
