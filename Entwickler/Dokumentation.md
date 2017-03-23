@@ -142,7 +142,8 @@ type
     // result: TRUE on success
     function deleteStudent(var student: TStudent): boolean;
 
-
+`
+`
     /////////////////////////////////////////////////////////
     //             RENTAL                                  //
     /////////////////////////////////////////////////////////
