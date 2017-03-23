@@ -18,7 +18,7 @@ Um sich in den einzelnen Programmteilen zurechtzufinden, sind die Klassen und Fu
 
 Es war die Absicht des Entwicklerteams den Quellcode nachvollziehbar zu Strukturierung damit sich dritte einfach einarbeiten können. Um diesen Prozess weiter zu erleichtern, stellen im Folgenden die jeweiligen Unterteams ihren Programmteil nocheinmal genauer dar.
 
-Kommentierung des Codes…
+**Hinweis:** Das Projekt lässt sich sowohl auf 32Bit als auch 64Bit Maschinen mit Lazarus kompilieren, jedoch wird erfahrungsgemäß eine 32Bit Version von Lazarus selbst benötigt, um ein problemloses Arbeiten mit dem Projekt zu ermöglichen.
 
 Warum Lazarus???????
 
@@ -321,8 +321,4 @@ Im Administrationstab kann sich der Administrator einloggen. Der Administratorzu
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## Barcode-Generator
-### "MVC???"
-- Aufbau/Struktur
-- Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
-- Anpassbarkeit --> zb. an andere Drucker, andere Papiertypen etc.
-- Erweiterbarkeit --> zb.: QR-Codes
+**Bitte Pauls PDF verlinken!**
