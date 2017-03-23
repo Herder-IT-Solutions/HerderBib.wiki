@@ -30,10 +30,8 @@ Warum Lazarus???????
 ## Datenbank
 ### "Model"
 
-- Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
-- Erweiterbarkeit --> zb.: wie würde man neue Attribute einführen um auch nach Verlag und Autor sortieren zu können?
-- Student, Book, Rental Objekte...
+- Erweiterbarkeit --> zb.: wie würde man neue Attribute einführen um auch nach Verlag und Autor sortieren zu können?.
 
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
