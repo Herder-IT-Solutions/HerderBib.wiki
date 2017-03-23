@@ -43,6 +43,8 @@ Zum Schluss bestätigen Sie ihre Auswahl mit **"Zur Druckwarteschlange hinzufüg
 
 ## Schüler
 
+Bitte geben Sie die Schüler-ID-Nummer in das Feld **ID-Nummer** ein und drücken Sie auf **Schüler anzeigen**. Jetzt werden ihnen zu diesem Schüler auch alle weiteren Daten, wie Name oder Klasse angezeigt.
+Nun können Sie auche ein Barcode für den Schüler drucken, indem Sie auf **Strichcode in Druckwarteschlange** drücken. damit wird der Barcode der Druckwarteschlange hinzugefügt und wird gedruckt, sobald im Tab **Druckauftrag**, dieser bestätigt wird.
 ## Bücher
 
 ## Buchtypen
