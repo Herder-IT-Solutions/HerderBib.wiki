@@ -43,7 +43,7 @@ HerderBib speichert seine Daten innerhalb einer SQLite 3-Datenbank. Vorteile des
 Während der Arbeitsphase bemerkten wir, dass sich die Anbindung von Lazarus-Anwendungen an Datenbanken generell problematisch gestaltet; die Komponenten für verschiedenen Datenbanktypen ähneln zwar einander, sind jedoch nicht dokumentiert. Auch ein Blick in den Quelltext half uns nicht weiter, da Bezeichner weder selbsterklärend gewählt, noch dokumentiert sind.
 Letztendlich kamen wir mit dem Durchstöbern mehrerer Delphi-Foren und Ausprobieren zu einem funktionsfähigen Zustand, wobei uns noch bis heute einige Fragen offen geblieben sind. Die Sicherheit der Daten ist jedoch nicht gefährdet.
 
-Das ER-Modell von HerderBib setzt sich aus vier Entitäten zusammen, die nachfolgend erläutert werden. Nähere Informationen zur Anzeige der Werte lassen sich der GUI-Dokumentation entnehmen..
+Das ER-Modell von HerderBib setzt sich aus drei Entitäten zusammen, die nachfolgend erläutert werden. Nähere Informationen zur Anzeige der Werte lassen sich der GUI-Dokumentation entnehmen..
 
 Dem Schüler (`student`) ist eine ID (`id`) zugeordnet, welche für jeden Schüler einmalig ist und diesen identifiziert. Neben dem Vornamen (`first_name`) und Nachnamen (`last_name`) wird sein Geburtsdatum (`birth`) gespeichert, um ihn seitens der GUI schneller identifizieren zu können, anstatt den vollen Namen eintippen zu müssen. Zusätzlich zur Klasse (`class_name`) wird für spätere Zwecke der Benutzername der Schuldomäne (`ldap_user`) gespeichert, mit dem sich der Schüler im Schulnetzwerk anmelden kann.
 
