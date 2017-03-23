@@ -251,8 +251,8 @@ type
 Bsp. student
 1. Entitätsklasse `student` bearbeiten, um lokale Variable und Getter/Setter ergänzen, die Bedingungen für die Datenbank (Bsp. not NULL) prüfen
 2. `TDBConnection` bearbeiten, und zwar
-* In der `TDBConnection.setStudentFields`-Funktion analog zu den anderen Datenbankfeldern die Umsetzung zwischen SQL-Abfrage und Modellierung per `student`-Klasse ergänzen
-* Die  `TDBConnection.updateInsertStudent`-Funktion analog zu den anderen Datenbankfeldern und genau entgegengesetzt zur `TDBConnection.setStudentFields`-Funktion ergänzen. Falls das Datenbankfeld NULL sein darf, einen Null-Check wie beim Datenbankfeld `birth` durchführen, um das Feld im SQLQuery mit der `Clear`-Funktion auf NULL zu setzen.
+* In der `TDBConnection.setStudentFields`-Funktion analog zu den anderen Datenbankfeldern die Umsetzung zwischen SQL-Abfrage und Modellierung per `student`-Klasse ergänzen. Diese Funktionen überträgt Werte aus dem Ergebnis der Datenbankabfrage in Delphi-Objekte.
+* Die  `TDBConnection.updateInsertStudent`-Funktion analog zu den anderen Datenbankfeldern und genau entgegengesetzt zur `TDBConnection.setStudentFields`-Funktion ergänzen. Falls das Datenbankfeld NULL sein darf, einen Null-Check wie beim Datenbankfeld `birth` durchführen, um das Feld im SQLQuery mit der `Clear`-Funktion auf NULL zu setzen. Diese Funktion überträgt Werte aus Delphi-Objekten in die Datenbank. Dabei wird anhand der ID (existiert/existiert nicht) automatisch entschieden, ob ein neuer Datensatz eingefügt oder ein bestehender geändert werden muss.
 
 Alle Funktionen sind ausreichend kommentiert.
 
@@ -294,10 +294,9 @@ Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann 
 
 Zurechtfinden in der Unit:
 
-Der Quellcode ist alphabetisch gegliedert und mit Kommentaren versehen.
-Die Funktionen und Proceduren sind in Bücher (BOOK), Buchtypen (BOOKTYPE), Verleihbeziehungen (RENTAL) und Schüler (STUDENT) gegliedert.
-Die Namen der Funktionen und Proceduren sind stehts nach dem gleichen Prinzip aufgebaut, damit sofort bekannt wird was die Procedur oder die Funktion macht, ohne den Quelltext lesen zu müssen. So steht der Buchstabe, oder die erste Buchstabenkombination, zu Beginn jedes Funktionnamens als Kennzeichen dafür, auf welchen Bereich die Funktion oder Procedur zugreift (B für BOOK, BType für BOOKTYPE, R für RENTAL und S für STUDENT). Danach folgt eine grobe Angabe was die Funktion macht. So zum Beispiel bei `function SNew(lastN, firstN, classN: string; birth: TDate): int64` steht das 'S' für die Kathegorie Schüler und 'New' dafür dass ein, oder mehrere, neue Schüler eingetragen werden.  
-Es gibt allerdings auch Funktionen die mit 'get' beginnen. Diese sind Funktionen die Rückgabewerte diereckt aus der Datenbank anfordern, da sie in der uDBManagement neu verwaltet werden müssen oder von der GUI diereckt benötigt werden. Da diese Funktionenen in der Regel rein die Funktion aus der DBConnection aufrufen sind sie extra gekennzeichnet. 
+Die Funktionen der Unit sind alphabetisch gegliedert in die Kategorien Book, Booktype, Rental, Student.
+Im Interface steht jede Funktion mit umfassender Erläuterung zur Funktion, den Parameter und den Rückgabewerte.
+Auch die Funktionen in der Implementation sind unter den Gliederungspunkten alphabetisch sortiert. 
 An unübersichtlichen oder schwierigen Stellen unterstützen weitere Kommentare das Verständnis.
 
 Die uDBManagement ist in jeder Hinsicht erweiterbar, solange man die Trennung von Datenbankzugriffen in der DBConnection
