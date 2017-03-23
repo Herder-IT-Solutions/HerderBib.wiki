@@ -263,7 +263,7 @@ type
 ## Management-Klasse
 ### "Controller"
 
-Grundlegend ist die Management Unit dazu gedacht dass die Kommunikation zwischen GUI und Datenbank zu ordnen und zu vereinfachen. Wir stellen der GUI alle Funktionen zusammen, die sie braucht um alle geplanten Eigenschaften der Benutzeroberfläche zu realisieren. Zum einen fassen wir Funktionen aus der DBConnection zusammen und machen aus mehreren Funktionen eine, für die GUI gut nutzbare, Funktion. Zum anderen erweitern wir Funktionen der DBConnection. So erstellen wir die IDs für Bücher und Schüler sowie die dazugehörigen Prüfziffer und kommunizieren diese mit der GUI sowie mit der Datenbank.
+Grundlegend ist die Management Unit dazu gedacht, dass die Kommunikation zwischen GUI und Datenbank zu ordnen und zu vereinfachen. Wir stellen der GUI alle Funktionen zusammen, die sie braucht um alle geplanten Eigenschaften der Benutzeroberfläche zu realisieren. Zum einen fassen wir Funktionen aus der DBConnection zusammen und machen aus mehreren Funktionen eine, für die GUI gut nutzbare, Funktion. Zum anderen erweitern wir Funktionen der DBConnection. So erstellen wir die IDs für Bücher und Schüler, sowie die dazugehörigen Prüfziffer und kommunizieren diese mit der GUI sowie mit der Datenbank. 
 Des weiteren haben wir daran gearbeitet dass eine Schülerliste als .csv Datei automatisch eingelesen werden kann.
 
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
