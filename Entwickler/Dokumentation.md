@@ -39,9 +39,7 @@ Rolle von Objektorientierung(Student, book, rental objekte) --> hilfe benötigt!
 
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
-ER-Model: Janne, Michael
-
-
+### ER-Modell
 
 HerderBib speichert seine Daten innerhalb einer SQLite 3-Datenbank. Vorteile des SQL-Standards sind die weitreichende Verbreitung, eine gute Dokumentation und die uns bereits vorhanden gewesene Vertrautheit mit Struktur und Befehlen. Letztendlich entschieden wir uns für eine SQLite Datenbank an Stelle eines MySQL-Datenbankservers, da erstere Lösung für Laien komfortabler zu warten ist (auf einer einzigen Datei basierend, daher einfach zu sichern etc.). Performancetechnisch wäre ein MySQL-Server weit überlegen, allerdings sollte eine SQLite-Datenbank bei einer Single-User Anwendung die hier anfallenden Datenmengen problemlos verarbeiten können, hier überwiegen die Vorteile gegenüber den Nachteilen.
 
@@ -60,7 +58,7 @@ Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (renta
 
 
 
-Objektorientierung: Pablo
+### Objektorientierung
 
 Die Daten werden, außerhalb der Datenbank, in 4 Klassen gespeichert.
 Diese sind primär zur Zwischenspeicherung und objektorientierten Modellierung von Daten gedacht, die eigentliche Langzeitspeicherung erfolgt in der Datenbank. Für diese Zwischenspeicherung und Modellierung stehen die Klassen TStudent, TRental, TBook und TBooktype zur Verfügung. In der Datei DBConnection.pas befindet sich die Verwaltungsklasse für die Datenbank. 
