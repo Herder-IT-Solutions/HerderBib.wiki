@@ -268,7 +268,27 @@ Des weiteren haben wir daran gearbeitet dass eine Schülerliste als .csv Datei a
 
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Erweiterbarkeit
-- Einpflegen von Schülerdaten per CSV
+
+Das Einlesen der .csv Datei verläuft so, dass in dem Dokument alle Informationen systematisch abgelegt sind.
+Zunächst die Klasse, dann der Nachname, der Vorname und das Geburtsdatum. Dadurch können auch automatisch generierte
+.csv Dateien, die auch bei dem Eintragen der Schüler in die Schuldatenbank genutzt werden, vom Programm in die Datenbank
+übernommen werden. Wichtig ist dass die einzelnen Informationen mit einem Semikolon getrennt sind. Damit werden alle 
+nachfolgendne Werte nach dem Geburtsdatum ignoriert. So wird auch das Geschlecht welches in den automatisch generierten
+Listen enthalten ist aber für unsere Datenbank irrelevant ist ignoriert.
+
+So ist ein Eintrag in einer .csv Datei '12;Mustermann;Max;01-01-2000;m' wird er Wert für Wert ausgelesen.
+Die einzelnen Werte werden in verschiedenen Strings gespeichert und mittels Funktionen aus der DBConnection
+in die Datenbank eingetragen. So enstehen vier Strings:
+	cname := '12'
+	lname := 'Mustermann'
+	fname := 'Max'
+	birth := '01-01-2000'
+	
+Alles was nach dem Geburtsdatum kommt wird ignoriert.
+Zudem wird darauf geachtet dass bei bereits in der Datenbank vorhandenen Einträgen nur die Klasse neu eingetragen wird.
+So muss beim Anlegen der .csv Datei nicht darauf geachtet werden dass nur neue Einträge hinzu kommen oder dass alte
+Eintäge manuell bearbeitet werden.
+
 - Übergabe von Ausleihbeziehungen als CSV an GUI
 
 Die IDs der Schüler werden gleich den IDs der Bücher generiert. Zunächst wird bei beiden ID-Arten eine zufällige Zahl (für Bücher zwischen 300001 und 800001, für Schüler zwischen 100000 und 300000) erstellt. Da für den verwendeten Strichcode die letzte Ziffer eine Prüfziffer sein muss, wird diese berechnet und hinten an die vorher generierte Zahl angehängt.
