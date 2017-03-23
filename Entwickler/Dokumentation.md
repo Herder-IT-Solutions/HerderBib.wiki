@@ -298,8 +298,6 @@ von den verwaltenden Funktionen in der uDBManagement klar beibehält. Variablen 
 und solange Rücksprache mit der Datenbank Gruppe gehalten wird, ist der Zugriff auf deren Funktionen einfach.
 Es ist wichtig dass bei einer Erweiterung beide Gruppen gut zusammenarbeiten und kommunizieren.
 
-- "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
-
 ## GUI
 ### Namensgebung von GUI-Elementen
 1. Zwei Buchstaben für den Elementtyp (Lb für `TLabel`, Ed für `TEdit`, ...)
