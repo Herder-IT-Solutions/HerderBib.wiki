@@ -46,13 +46,13 @@ Letztendlich kamen wir mit dem Durchstöbern mehrerer Delphi-Foren und Ausprobie
 
 Das ER-Modell von HerderBib setzt sich aus vier Entitäten zusammen, die nachfolgend erläutert werden. Nähere Informationen zur Anzeige der Werte lassen sich der GUI-Dokumentation entnehmen..
 
-Dem Schüler (student) ist eine ID (id) zugeordnet, welche für jeden Schüler einmalig ist und diesen identifiziert. Neben dem Vornamen (first_name) und Nachnamen (last_name) wird sein Geburtsdatum (birth) gespeichert, um ihn seitens der GUI schneller identifizieren zu können, anstatt den vollen Namen eintippen zu müssen. Zusätzlich zur Klasse (class_name) wird für spätere Zwecke der Benutzername der Schuldomäne (ldap_user) gespeichert, mit dem sich der Schüler im Schulnetzwerk anmelden kann.
+Dem Schüler (`student`) ist eine ID (`id`) zugeordnet, welche für jeden Schüler einmalig ist und diesen identifiziert. Neben dem Vornamen (`first_name`) und Nachnamen (`last_name`) wird sein Geburtsdatum (`birth`) gespeichert, um ihn seitens der GUI schneller identifizieren zu können, anstatt den vollen Namen eintippen zu müssen. Zusätzlich zur Klasse (`class_name`) wird für spätere Zwecke der Benutzername der Schuldomäne (`ldap_user`) gespeichert, mit dem sich der Schüler im Schulnetzwerk anmelden kann.
 
-Buchtypen (booktype) repräsentieren einzelne Buchserien (Bsp. “Elemente der Mathematik, Klasse 12, ISBN …”), von der ein oder mehrere Exemplare angeschafft wurden. Neben ISBN-Nummer (isbn), Titel (title) und Fach (subject) wird eine Regalnummer (storage) gespeichert, um das Buch in Bibliothekssituationen schneller ausgeben zu können.
+Buchtypen (`booktype`) repräsentieren einzelne Buchserien (Bsp. “Elemente der Mathematik, Klasse 12, ISBN …”), von der ein oder mehrere Exemplare angeschafft wurden. Neben ISBN-Nummer (`isbn`), Titel (`title`) und Fach (`subject`) wird eine Regalnummer (`storage`) gespeichert, um das Buch in Bibliothekssituationen schneller ausgeben zu können.
 
-Jedes Buch (book) ist per ISBN (isbn) einem Buchtypen zugeordnet. Neben einer eindeutigen Identifikationsnummer (id), die auch im ins Buch geklebten Barcode enthalten ist, wird der aktuelle Zustand des Buchs (condition) auf einer Skala in Form von einer einstelligen Zahl gespeichert.
+Jedes Buch (`book`) ist per ISBN (`isbn`) einem Buchtypen zugeordnet. Neben einer eindeutigen Identifikationsnummer (`id`), die auch im ins Buch geklebten Barcode enthalten ist, wird der aktuelle Zustand des Buchs (`condition`) auf einer Skala in Form von einer einstelligen Zahl gespeichert.
 
-Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (rental) dargestellt, da hier noch die zusätzlichen Attribute Ausleihdatum (rental_date) und Rückgabedatum (return_date) gespeichert werden. Per Abfrage nach Buch-ID lässt sich so eine komplette Verleihhistorie anzeigen.
+Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (`rental`) dargestellt, da hier noch die zusätzlichen Attribute Ausleihdatum (`rental_date`) und Rückgabedatum (`return_date`) gespeichert werden. Per Abfrage nach Buch-ID lässt sich so eine komplette Verleihhistorie anzeigen.
 
 
 
@@ -60,10 +60,10 @@ Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (renta
 
 Die Daten werden, außerhalb der Datenbank, in 4 Klassen gespeichert.
 Diese sind primär zur Zwischenspeicherung und objektorientierten Modellierung von Daten gedacht, die eigentliche Langzeitspeicherung erfolgt in der Datenbank. Für diese Zwischenspeicherung und Modellierung stehen die Klassen `TStudent`, `TRental`, `TBook` und `TBooktype` zur Verfügung. In der Datei DBConnection.pas befindet sich die Verwaltungsklasse für die Datenbank. 
-Entity-Objekte (book, booktype, student, rental) werden referenziert (als Adresse im Speicher) übergeben, um Dateninkonsiszenzen auszuschließen. Wenn in der GUI ein Objekt gelöscht wird, wird es von der TDBConnection zerstört. Daraufhin können Eigenschaften des Objekts nicht mehr abgefragt werden.
-Diese Klasse heißt "TDBConnection" und beinhaltet diverse Funktionen, die auf die Datenbank zugreifen indem sie Daten auslesen, löschen, oder einfügen. Im Konstruktor wird zuerst eine Verbindung zur Datenbank hergestellt. Auf diese wird durch die Funktionen zugegriffen solange wie das Objekt besteht. Daher sollte stets nur ein TDBConnection Objekt existieren um Komplikationen zu vermeiden, welche entstehen könnten wenn mehrere Datenbankverbindungen gleichzeitig bestehen.
+Entity-Objekte (`book`, `booktype`, `student`, `rental`) werden referenziert (als Adresse im Speicher) übergeben, um Dateninkonsiszenzen auszuschließen. Wenn in der GUI ein Objekt gelöscht wird, wird es von der TDBConnection zerstört. Daraufhin können Eigenschaften des Objekts nicht mehr abgefragt werden.
+Diese Klasse heißt `TDBConnection` und beinhaltet diverse Funktionen, die auf die Datenbank zugreifen indem sie Daten auslesen, löschen, oder einfügen. Im Konstruktor wird zuerst eine Verbindung zur Datenbank hergestellt. Auf diese wird durch die Funktionen zugegriffen solange wie das Objekt besteht. Daher sollte stets nur ein TDBConnection Objekt existieren um Komplikationen zu vermeiden, welche entstehen könnten wenn mehrere Datenbankverbindungen gleichzeitig bestehen.
 Um häufig verwendete Variablen einfach/effizient ändern zu können werden in der Datei “DBConstants.pas” einige wichtige Konstanten definiert.
-Der Vorteil in der Verwendung von Klassen zur Speicherung von Entitätsdaten im Vergleich zu simpleren Arrays liegt in der besseren objektorientierten Modellierbarkeit und Codeeffizienz, da beispielsweise bei der Funktion TDBConnection.getBookById einfach ein TBook-Objekt anstatt mehreren Strings zurückgegeben werden kann. Die Funktionen selbst sind im Code kommentiert um das Verständnis dieser zu garantieren.
+Der Vorteil in der Verwendung von Klassen zur Speicherung von Entitätsdaten im Vergleich zu simpleren Arrays liegt in der besseren objektorientierten Modellierbarkeit und Codeeffizienz, da beispielsweise bei der Funktion TDBConnection.getBookById einfach ein `TBook`-Objekt anstatt mehreren Strings zurückgegeben werden kann. Die Funktionen selbst sind im Code kommentiert um das Verständnis dieser zu garantieren.
 Der folgende Code ist die komplette Deklaration der TDBConnection Klasse mit Kommentaren zu den einzelnen Funktionen:
 
 
