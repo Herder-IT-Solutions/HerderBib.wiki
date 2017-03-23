@@ -44,8 +44,8 @@ Buchtypen (`booktype`) repräsentieren einzelne Buchserien (Bsp. “Elemente der
 
 Jedes Buch (`book`) ist per ISBN (`isbn`) einem Buchtypen zugeordnet. Neben einer eindeutigen Identifikationsnummer (`id`), die auch im ins Buch geklebten Barcode enthalten ist, wird der aktuelle Zustand des Buchs (`condition`) auf einer Skala in Form von einer einstelligen Zahl gespeichert.
 
-Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (`rental`) dargestellt, da hier noch die zusätzlichen Attribute Ausleihdatum (`rental_date`) und Rückgabedatum (`return_date`) gespeichert werden. Per Abfrage nach Buch-ID lässt sich so eine komplette Verleihhistorie anzeigen. Außerdem sichert eine ID (`id`) die Identifizierbarkeit der Rentals, da eine Identifizierung über die beiden Date-Attribute nicht zwingend eindeutig ist.
-
+Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (`rental`) dargestellt. Sie besitzt die Attribute Ausleihdatum (`rental_date`), Rückgabedatum (`return_date`) und ID (id). Die ID stellt eine eindeutige Identifikation der Rentals sicher, da eine Identifizierung über die beiden Fremdschlüssel (book_id und student_id) nicht immer eindeutig ist. Dies ist der Fall, wenn dasselbe Buch zwei Jahre hintereinander vom selben Schüler ausgeliehen wird. 
+Per Abfrage nach Buch-ID lässt sich eine komplette Verleihhistorie anzeigen. 
 
 
 ### Objektorientierung
