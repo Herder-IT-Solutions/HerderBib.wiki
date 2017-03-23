@@ -3,16 +3,20 @@ Hier soll eine technische Dokumentation des Codes folgen.
 
 ## Übersicht
 
-Das Projekt wurde mithilfe von vier mehr oder weniger unabhängigen Entwicklerteams realisiert. Jedes Team hat sich einem anderen Programmteil gewidmet. Die „Datenbankengruppe“ verwaltet die Unit „DBConnection" und setzt das grundsätzliche Datenbankenmodell um und stellt Funktionen zur Datenabfrage und Manipulation zur Verfügung. Im MVC-Modell würde man ihr die Funktion des „Modells" zuweisen
+Das Projekt wurde mithilfe von vier mehr oder weniger unabhängigen Entwicklerteams realisiert. Jedes Team hat sich einem anderen Programmteil gewidmet. Die „Datenbankengruppe“ verwaltet die Unit „DBConnection" und setzt das grundsätzliche Datenbankenmodell um und stellt Funktionen zur Datenabfrage und Manipulation zur Verfügung. Im MVC-Konzept würde man ihr die Funktion des „Modells" zuweisen
 
 Die „GUI-Gruppe“ ist zuständig für die Unit „gui“ und somit für die Lazarus Form, den für den Nutzer sichtbaren Teil. Der Name ergibt sich aus dem englischen Graphical User Interface, was eine geläufige Bezeichnung für Benutzeroberflächen ist. Sie stellt Datensätze aus der Datenbank anschaulich dar, lässt den Nutzer Daten manipulieren und sendet diese Nutzerinteraktionen mehr oder weniger direkt an die „Management“ Gruppe. Der GUI fällt einerseits die traditionelle Aufgabe des „Views“ zu, da sie aber auch schon viele Nutzereingaben interpretiert, übernimmt sie teilweise Aufgaben, die ursprünglich in die Zuständigkeit des s.g. „Controllers“ fallen.
 
-Die Management Gruppe (uManagement Unit) bildet das Bindeglied zwischen View und Management, in dem es die Anfragen der GUI entgegennimmt, an DBConnection weiterleitet und gegebenenfalls von dieser wieder Daten an die GUI gibt, damit sie dargestellt werden können. Management übernimmt außerdem die Erstellung der 8-stelligen Schüler- und Buch-IDs samt Prüfziffer und das einpflegen neuer Schülerdatensätze in die Datenbank per CSV-Dateiformat, beides Aufgaben die von der GUI unabhängig sein sollten. Sie lässt sich anhand des MVC-Modells am ehesten als Controller-Gruppe einordnen.
+Die Management Gruppe (uManagement Unit) bildet das Bindeglied zwischen View und Management, in dem es die Anfragen der GUI entgegennimmt, an DBConnection weiterleitet und gegebenenfalls von dieser wieder Daten an die GUI gibt, damit sie dargestellt werden können. Management übernimmt außerdem die Erstellung der 8-stelligen Schüler- und Buch-IDs samt Prüfziffer und das einpflegen neuer Schülerdatensätze in die Datenbank per CSV-Dateiformat, beides Aufgaben die somit von der GUI unabhängig gewartet werden können. uManagement lässt sich anhand des MVC-Modells am ehesten als Controller-Gruppe einordnen.
 
-Ebenso als eigenständige Einheit sind die Generierung und der Druck von Schüler- bzw. Buch-Barcodes angelegt. Dies wird in der Unit „uBarcodePrint“ umgesetzt. Sie übernimmt alle Aufgaben, die von dem Nutzerbefehl „Barcodes-Drucken“ und der damit verbundenen Übergabe einer „Druckwarteschlange“ , die von der GUI aggregiert wurde bis zum Druck mehrere Barcodes auf ein dafür vorgesehenes Papier mit Klebebeschichtung.
+Ebenso als eigenständige Einheit sind die Generierung und der Druck von Schüler- bzw. Buch-Barcodes angelegt. Dies wird in der Unit „uBarcodePrint“ umgesetzt. Sie übernimmt alle Aufgaben, die von dem Nutzerbefehl „Barcodes-Drucken“ und der damit verbundenen Übergabe einer von der GUI aggregierten „Druckwarteschlange“, bis zum Druck mehrerer Barcodes auf ein dafür vorgesehenes Papier mit Klebebeschichtung.
 
-Diese Modularisierung ermöglicht es all diese Programmteile möglichst unabhängig voneinander warten und auch erweitern zu können. Naturgemäß sind View und Controller immer noch abhängig vom Modell, dessen Änderungen also immer auch Auswirkung auf das restliche Programm haben. Jedoch können komplett neue Nutzeroberflächen gestaltet werden, ohne das Modell zu beeinträchtigen. 
+Diese Modularisierung ermöglicht es diese Programmteile möglichst unabhängig voneinander implementieren, warten und auch erweitern zu können. Naturgemäß sind View und Controller immer noch abhängig vom Modell, dessen Änderungen also immer auch Auswirkung auf das restliche Programm haben. Jedoch könnten komplett neue Nutzeroberflächen gestaltet werden, ohne das Modell zu beeinträchtigen.
 Ebenso ist eine Veränderung der Barcode-Logik denkbar oder sogar eine Umstellung auf QR-Codes, ohne den restlichen Code groß ändern zu müssen.
+
+Um sich in den einzelnen Programmteilen zurechtzufinden, sind die Klassen und Funktionsnahmen so selbsterklärend wie möglich gewählt. Außerdem finden sich besonders in uManagement und DBConnection Kommentare, die z.B: die Auswirkungen und Rückgabewerte von Funktionen erleutern. Zu großen Teilen ist diese Namensgebung und Kommentierung in englischer Sprache erfolgt, da sich die meisten Gruppenmitglieder damit wohler fühlten.
+
+Es war die Absicht des Entwicklerteams den Quellcode nachvollziehbar zu Strukturierung damit sich dritte einfach einarbeiten können. Um diesen Prozess weiter zu erleichtern, stellen im Folgenden die jeweiligen Unterteams ihren Programmteil nocheinmal genauer dar.
 
 Kommentierung des Codes…
 
@@ -25,7 +29,6 @@ Warum Lazarus???????
 - Erweiterbarkeit
 - Was ein SysAdmin wissen sollte...
 - Testwerte in der Datenbank
-- unterschied Schüler- und Buch-ID
 
 ## Datenbank
 ### "Model"
@@ -58,7 +61,7 @@ Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (`rent
 ### Objektorientierung
 
 Die Daten werden, außerhalb der Datenbank, in 4 Klassen gespeichert.
-Diese sind primär zur Zwischenspeicherung und objektorientierten Modellierung von Daten gedacht, die eigentliche Langzeitspeicherung erfolgt in der Datenbank. Für diese Zwischenspeicherung und Modellierung stehen die Klassen `TStudent`, `TRental`, `TBook` und `TBooktype` zur Verfügung. In der Datei DBConnection.pas befindet sich die Verwaltungsklasse für die Datenbank. 
+Diese sind primär zur Zwischenspeicherung und objektorientierten Modellierung von Daten gedacht, die eigentliche Langzeitspeicherung erfolgt in der Datenbank. Für diese Zwischenspeicherung und Modellierung stehen die Klassen `TStudent`, `TRental`, `TBook` und `TBooktype` zur Verfügung. In der Datei DBConnection.pas befindet sich die Verwaltungsklasse für die Datenbank.
 Entity-Objekte (`book`, `booktype`, `student`, `rental`) werden referenziert (als Adresse im Speicher) übergeben, um Dateninkonsiszenzen auszuschließen. Wenn in der GUI ein Objekt gelöscht wird, wird es von der TDBConnection zerstört. Daraufhin können Eigenschaften des Objekts nicht mehr abgefragt werden.
 Diese Klasse heißt `TDBConnection` und beinhaltet diverse Funktionen, die auf die Datenbank zugreifen indem sie Daten auslesen, löschen, oder einfügen. Im Konstruktor wird zuerst eine Verbindung zur Datenbank hergestellt. Auf diese wird durch die Funktionen zugegriffen solange wie das Objekt besteht. Daher sollte stets nur ein TDBConnection Objekt existieren um Komplikationen zu vermeiden, welche entstehen könnten wenn mehrere Datenbankverbindungen gleichzeitig bestehen.
 Um häufig verwendete Variablen einfach/effizient ändern zu können werden in der Datei “DBConstants.pas” einige wichtige Konstanten definiert.
@@ -262,7 +265,7 @@ type
 
 Grundlegend ist die Management Unit dazu gedacht dass die Kommunikation zwischen GUI und Datenbank zu ordnen und zu vereinfachen. Wir stellen der GUI alle Funktionen zusammen, die sie braucht um alle geplanten Eigenschaften der Benutzeroberfläche zu realisieren. Zum einen fassen wir Funktionen aus der DBConnection zusammen und machen aus mehreren Funktionen eine, für die GUI gut nutzbare, Funktion. Zum anderen erweitern wir Funktionen der DBConnection. So erstellen wir die IDs für Bücher und Schüler sowie die dazugehörigen Prüfziffer und kommunizieren diese mit der GUI sowie mit der Datenbank.
 Des weiteren haben wir daran gearbeitet dass eine Schülerliste als .csv Datei automatisch eingelesen werden kann.
- 
+
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Erweiterbarkeit
 - Einpflegen von Schülerdaten per CSV
@@ -288,7 +291,7 @@ Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann 
 
 Im Administrationstab kann sich der Administrator einloggen. Der Administratorzugang wird bis jetzt sehr primitiv gelöst, dadurch, dass die Prozedur die bei Logineingabe ausgeführt wird, alle Administrationsfunktionen freischaltet.
 ### "View / Controller"
-- Aufbau/Struktur (high level) 
+- Aufbau/Struktur (high level)
 - Wie findet man sich im code zurecht(wie sind comments, so es denn welche gibt, zu interpretieren)
 - Erweiterbarkeit
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
