@@ -59,11 +59,13 @@ Rolle von Objektorientierung(Student, book, rental objekte) --> hilfe benötigt!
 4. Bezeichner des Elements (der Bedeutung entsprechend)
 
 **LbInfoStudError** ist also das Label das Fehler im Tab Info/Student ausgibt
+### Administration
+
+Im Administrationstab kann sich der Administrator einloggen. Der Administratorzugang wird bis jetzt sehr primitiv gelöst, dadurch, dass die Prozedur die bei Logineingabe ausgeführt wird, alle Administrationsfunktionen freischaltet.
 ### "View / Controller"
-- Aufbau/Struktur (high level) --> z.B. kurze erklärung der Namens-Logik von Elementen
+- Aufbau/Struktur (high level) 
 - Wie findet man sich im code zurecht(wie sind comments, so es denn welche gibt, zu interpretieren)
 - Erweiterbarkeit
-- Rechte/Funktion von Adminzugang
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## Barcode-Generator
