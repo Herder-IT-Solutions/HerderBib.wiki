@@ -281,12 +281,12 @@ Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann 
 
 ## GUI
 ### Namensgebung von GUI-Elementen
-1. Zwei Buchstaben für den Elementtyp (Lb für TLabel, Ed für TEdit, ...)
+1. Zwei Buchstaben für den Elementtyp (Lb für `TLabel`, Ed für `TEdit`, ...)
 2. Name des Tabs (Info für den Tab "Informationen betrachten und bearbeiten")
 3. Name des Untertabs (Student für den Tab "Schüler")
 4. Bezeichner des Elements (der Bedeutung entsprechend)
 
-**LbInfoStudError** ist also das Label das Fehler im Tab Info/Student ausgibt
+`LbInfoStudError` ist also das Label das Fehler im Tab Info/Student ausgibt
 ### Administration
 
 Im Administrationstab kann sich der Administrator einloggen. Der Administratorzugang wird bis jetzt sehr primitiv gelöst, dadurch, dass die Prozedur die bei Logineingabe ausgeführt wird, alle Administrationsfunktionen freischaltet.
