@@ -270,13 +270,13 @@ So ist ein Eintrag in einer .csv Datei '12;Mustermann;Max;01-01-2000;m' wird er 
 Die einzelnen Werte werden in verschiedenen Strings gespeichert und mittels Funktionen aus der DBConnection
 in die Datenbank eingetragen. So enstehen vier Strings:
 
-cname := '12'
+`cname := '12'`
 
-lname := 'Mustermann'
+`lname := 'Mustermann'`
 
-fname := 'Max'
+`fname := 'Max'`
 
-birth := '01-01-2000'
+`birth := '01-01-2000'`
 	
 Alles was nach dem Geburtsdatum kommt wird ignoriert.
 Zudem wird darauf geachtet dass bei bereits in der Datenbank vorhandenen Einträgen nur die Klasse neu eingetragen wird.
