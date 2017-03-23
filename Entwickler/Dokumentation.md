@@ -279,8 +279,6 @@ Zudem wird darauf geachtet dass bei bereits in der Datenbank vorhandenen Einträ
 So muss beim Anlegen der .csv Datei nicht darauf geachtet werden dass nur neue Einträge hinzu kommen oder dass alte
 Eintäge manuell bearbeitet werden.
 
-- Übergabe von Ausleihbeziehungen als CSV an GUI
-
 Die IDs der Schüler werden gleich den IDs der Bücher generiert. Zunächst wird bei beiden ID-Arten eine zufällige Zahl (für Bücher zwischen 300001 und 800001, für Schüler zwischen 100000 und 300000) erstellt. Da für den verwendeten Strichcode die letzte Ziffer eine Prüfziffer sein muss, wird diese berechnet und hinten an die vorher generierte Zahl angehängt.
 
 Prüfzifferberechnung:
