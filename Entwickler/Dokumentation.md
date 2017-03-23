@@ -310,7 +310,7 @@ Es ist wichtig dass bei einer Erweiterung beide Gruppen gut zusammenarbeiten und
 ### Administration
 
 Im Administrationstab kann sich der Administrator einloggen. Der Administratorzugang wird bis jetzt sehr primitiv gelöst, dadurch, dass die Prozedur die bei Logineingabe ausgeführt wird, alle Administrationsfunktionen freischaltet.
-### "View / Controller"
+### Im Code zurecht finden
 Der Zweck von GUI-Elementen lässt sich eindeutig an ihrer Position in der Form sowie an ihrer Benennung erkennen,  daher haben wir im Code auf Kommentare verzichtet. Die Funktionsweise verschiedener Tabs kann schnell mit dem Objektinspektor erschlossen werden.
 Die meisten Buttons greifen direkt auf eine Funktion aus TManagement zu, gelegentlich wird eine lokale Variable zur Durchführung dieser benötigt.
 Sollte die GUI erweitert werden müssen können jederzeit neue Tabs erstellt werden oder neue Elemente in bestehende Tabs eingefügt werden. Die neuen Aufgaben müssen aber selbstverständlich mit entsprechenden Funktionen aus TManagement unterstützt werden.
