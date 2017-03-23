@@ -257,7 +257,6 @@ Grundlegend ist die Management Unit dazu gedacht, dass die Kommunikation zwische
 Des weiteren haben wir daran gearbeitet dass eine Schülerliste als .csv Datei automatisch eingelesen werden kann.
 
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
-- Erweiterbarkeit
 
 Das Einlesen der .csv Datei verläuft so, dass in dem Dokument alle Informationen systematisch abgelegt sind.
 Zunächst die Klasse, dann der Nachname, der Vorname und das Geburtsdatum. Dadurch können auch automatisch generierte
@@ -265,7 +264,6 @@ Zunächst die Klasse, dann der Nachname, der Vorname und das Geburtsdatum. Dadur
 übernommen werden. Wichtig ist dass die einzelnen Informationen mit einem Semikolon getrennt sind. Damit werden alle 
 nachfolgendne Werte nach dem Geburtsdatum ignoriert. So wird auch das Geschlecht welches in den automatisch generierten
 Listen enthalten ist aber für unsere Datenbank irrelevant ist ignoriert.
-
 So ist ein Eintrag in einer .csv Datei '12;Mustermann;Max;01-01-2000;m' wird er Wert für Wert ausgelesen.
 Die einzelnen Werte werden in verschiedenen Strings gespeichert und mittels Funktionen aus der DBConnection
 in die Datenbank eingetragen. So enstehen vier Strings:
@@ -290,6 +288,11 @@ Die IDs der Schüler werden gleich den IDs der Bücher generiert. Zunächst wird
 Prüfzifferberechnung:
 Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen addiert und dann mit drei multipliziert, dazu werden alle Zahlen auf den geraden Ziffernpositionen addiert. Von dieser Summe wird der Mod10 genommen. Diese Zahl (0-10) -10 ist dann die Prüfziffer.
 Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann ist die Prüfziffer 0.
+
+Die uDBManagement ist in jeder Hinsicht erweiterbar, solange man die Trennung von Datenbankzugriffen in der DBConnection
+von den Verwaltenden Funktionen in der uDBManagement klar beibehält. Variablen sind eindeutig erkennbar oder beschienen
+und solange Rücksprache mit der Datenbank Gruppe gehalten wird, ist der Zugriff auf deren Funktionen einfach.
+Es ist wichtig dass bei einer Erweiterung beide Gruppen gut zusammenarbeiten und kommunizieren.
 
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
