@@ -30,6 +30,7 @@ Warum Lazarus???????
 ## Datenbank
 ### "Model"
 
+TODOs:
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Erweiterbarkeit --> zb.: wie würde man neue Attribute einführen um auch nach Verlag und Autor sortieren zu können?.
 
