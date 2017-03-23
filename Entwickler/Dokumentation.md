@@ -315,7 +315,7 @@ Im Administrationstab kann sich der Administrator einloggen. Der Administratorzu
 Der Zweck von GUI-Elementen lässt sich eindeutig an ihrer Position in der Form sowie an ihrer Benennung erkennen,  daher haben wir im Code auf Kommentare verzichtet. Die Funktionsweise verschiedener Tabs kann schnell mit dem Objektinspektor erschlossen werden.
 Die meisten Buttons greifen direkt auf eine Funktion aus TManagement zu, gelegentlich wird eine lokale Variable zur Durchführung dieser benötigt.
 Sollte die GUI erweitert werden müssen können jederzeit neue Tabs erstellt werden oder neue Elemente in bestehende Tabs eingefügt werden. Die neuen Aufgaben müssen aber selbstverständlich mit entsprechenden Funktionen aus TManagement unterstützt werden.
-In allen Aufgabenbereichen werden Exeptions abgefangen um zu verhindern, dass das Programm während der Benutzung abstürzt,  sollte der Nutzer eine falsche Eingabe tätigen. Stattdessen  wird ihm eine Fehlermeldung angezeigt, die ihn auf seinen Fehler hinweist und die er bei Bedarf in der Wiki nachschlagen kann.
+In allen Aufgabenbereichen werden "Exceptions" abgefangen um zu verhindern, dass das Programm während der Benutzung abstürzt,  sollte der Nutzer eine falsche Eingabe tätigen. Stattdessen  wird ihm eine Fehlermeldung angezeigt, die ihn auf seinen Fehler hinweist und die er bei Bedarf in der Wiki nachschlagen kann.
 
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
