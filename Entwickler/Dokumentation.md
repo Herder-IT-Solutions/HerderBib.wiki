@@ -267,7 +267,12 @@ Des weiteren haben wir daran gearbeitet dass eine Schülerliste als .csv Datei a
 - Erweiterbarkeit
 - Einpflegen von Schülerdaten per CSV
 - Übergabe von Ausleihbeziehungen als CSV an GUI
-- Generierung von IDs --> Prüfziffern erklären --> unterschied Schüler- und Buch-ID
+Die IDs der Schüler werden genau wie die IDs der Bücher generiert. Zuerst wird bei beiden ID-Arten eine zufällige Zahl (für Bücher zwischen 300001 und 800001) (für Schüler zwischen 100000 und 300000) erstellt. Da für den verwendeten Strichcode die letzte Ziffer eine Prüfziffer sein muss, wird diese berechnet und hinten an die vorher generierte Zahl angehengt.
+
+Prüfzifferberechnung:
+Es werden alle Zahlen die sich auf  ungeraden Zifferstellen befinden zusammen addiert und dann mit drei multipliziert, dazu werden alle Zahlen auf den geraden Zifferpositionen addiert. Von dieser Summe wird der Mod10 genommen. Diese Zahl (0-10) ist dann die Prüfziffer.
+Ausnahme: Wenn bei der Mod10-berechnung eine 10 als Ergebnis heraus kommt, dann ist die Prüfziffer 0.
+
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## GUI
