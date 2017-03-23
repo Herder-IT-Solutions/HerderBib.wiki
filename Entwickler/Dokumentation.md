@@ -48,7 +48,7 @@ Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (`rent
 Per Abfrage nach Buch-ID lässt sich eine komplette Verleihhistorie anzeigen. 
 
 
-### Objektorientierung
+### Objektorientierung der Datenbankmodellierung
 
 Die Daten werden, außerhalb der Datenbank, in 4 Klassen gespeichert.
 Diese sind primär zur Zwischenspeicherung und objektorientierten Modellierung von Daten gedacht, die eigentliche Langzeitspeicherung erfolgt in der Datenbank. Für diese Zwischenspeicherung und Modellierung stehen die Klassen `TStudent`, `TRental`, `TBook` und `TBooktype` zur Verfügung. In der Datei DBConnection.pas befindet sich die Verwaltungsklasse für die Datenbank.
@@ -249,6 +249,12 @@ type
   end;
 ```
 
+### Erweiterung um weitere Datenbankfelder
+Bsp. student
+1. Entitätsklasse `student` bearbeiten, um lokale Variable und Getter/Setter ergänzen, die Bedingungen für die Datenbank (Bsp. not NULL) prüfen
+2. TDBConnection bearbeiten, und zwar
+2.1 in der `setStudentFields`-Funktion analog zu den anderen Datenfeldern 
+
 
 ## Management-Klasse
 ### "Controller"
@@ -282,7 +288,7 @@ Eintäge manuell bearbeitet werden.
 Die IDs der Schüler werden gleich den IDs der Bücher generiert. Zunächst wird bei beiden ID-Arten eine zufällige Zahl (für Bücher zwischen 300001 und 800001, für Schüler zwischen 100000 und 300000) erstellt. Da für den verwendeten Strichcode die letzte Ziffer eine Prüfziffer sein muss, wird diese berechnet und hinten an die vorher generierte Zahl angehängt.
 
 Prüfzifferberechnung:
-Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen addiert und dann mit drei multipliziert, dazu werden alle Zahlen auf den geraden Ziffernpositionen addiert. Von dieser Summe wird der Mod10 genommen und dieser Wert wiederum von der natürlichen Zahl 10 abgezogen. So entsteht eine einstellige Prüfziffer.
+Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen addiert und dann mit drei multipliziert, dazu werden alle Zahlen auf den geraden Ziffernpositionen addiert. Von dieser Summe wird der Mod10 genommen. Diese Zahl (0-10) -10 ist dann die Prüfziffer.
 Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann ist die Prüfziffer 0.
 
 Zurechtfinden in der Unit:
