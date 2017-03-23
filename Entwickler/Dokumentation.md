@@ -292,4 +292,4 @@ Im Administrationstab kann sich der Administrator einloggen. Der Administratorzu
 - Aufbau/Struktur
 - Wie findet man sich im code zurecht(wie sind comments zu interpretieren)
 - Anpassbarkeit --> zb. an andere Drucker, andere Papiertypen etc.
-- Erweiterbarkeit
+- Erweiterbarkeit --> zb.: QR-Codes
