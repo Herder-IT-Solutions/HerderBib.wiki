@@ -65,8 +65,8 @@ Um häufig verwendete Variablen einfach/effizient ändern zu können werden in d
 Der Vorteil in der Verwendung von Klassen zur Speicherung von Entitätsdaten im Vergleich zu simpleren Arrays liegt in der besseren objektorientierten Modellierbarkeit und Codeeffizienz, da beispielsweise bei der Funktion TDBConnection.getBookById einfach ein `TBook`-Objekt anstatt mehreren Strings zurückgegeben werden kann. Die Funktionen selbst sind im Code kommentiert um das Verständnis dieser zu garantieren.
 Der folgende Code ist die komplette Deklaration der TDBConnection Klasse mit Kommentaren zu den einzelnen Funktionen:
 
-`type
-  ArrayOfStudents = array of TStudent;
+`type`
+  `ArrayOfStudents = array of TStudent;`
   ArrayOfRentals = array of TRental;
   ArrayOfBooks = array of TBook;
   ArrayOfBooktypes = array of TBooktype;`
