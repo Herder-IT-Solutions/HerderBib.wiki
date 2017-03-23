@@ -290,7 +290,7 @@ Es werden alle Zahlen die sich auf  ungeraden Ziffernstellen befinden zusammen a
 Ausnahme: Wenn bei der Mod10-Berechnung eine 10 als Ergebnis heraus kommt, dann ist die Prüfziffer 0.
 
 Die uDBManagement ist in jeder Hinsicht erweiterbar, solange man die Trennung von Datenbankzugriffen in der DBConnection
-von den Verwaltenden Funktionen in der uDBManagement klar beibehält. Variablen sind eindeutig erkennbar oder beschienen
+von den verwaltenden Funktionen in der uDBManagement klar beibehält. Variablen sind eindeutig erkennbar oder beschienen
 und solange Rücksprache mit der Datenbank Gruppe gehalten wird, ist der Zugriff auf deren Funktionen einfach.
 Es ist wichtig dass bei einer Erweiterung beide Gruppen gut zusammenarbeiten und kommunizieren.
 
