@@ -52,6 +52,13 @@ Rolle von Objektorientierung(Student, book, rental objekte) --> hilfe benötigt!
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## GUI
+### Namensgebung von GUI-Elementen
+1. Zwei Buchstaben für den Elementtyp (Lb für TLabel, Ed für TEdit, ...)
+2. Name des Tabs (Info für den Tab "Informationen betrachten und bearbeiten")
+3. Name des Untertabs (Student für den Tab "Schüler")
+4. Bezeichner des Elements (der Bedeutung entsprechend)
+
+**LbInfoStudError** ist also das Label das Fehler im Tab Info/Student ausgibt
 ### "View / Controller"
 - Aufbau/Struktur (high level) --> z.B. kurze erklärung der Namens-Logik von Elementen
 - Wie findet man sich im code zurecht(wie sind comments, so es denn welche gibt, zu interpretieren)
