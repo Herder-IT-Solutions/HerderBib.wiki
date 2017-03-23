@@ -18,8 +18,6 @@ Kommentierung des Codes…
 
 Warum Lazarus???????
 
-Rolle von Objektorientierung(Student, book, rental objekte) --> hilfe benötigt!!
-
 
 
 - Modularisierung/Strukturierung --> Umsetzung von Model-View-Controller, wo ist es anders umgesetzt
