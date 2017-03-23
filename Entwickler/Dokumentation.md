@@ -39,6 +39,227 @@ Rolle von Objektorientierung(Student, book, rental objekte) --> hilfe benötigt!
 
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
+ER-Model: Janne, Michael
+
+
+
+HerderBib speichert seine Daten innerhalb einer SQLite 3-Datenbank. Vorteile des SQL-Standards sind die weitreichende Verbreitung, eine gute Dokumentation und die uns bereits vorhanden gewesene Vertrautheit mit Struktur und Befehlen. Letztendlich entschieden wir uns für eine SQLite Datenbank an Stelle eines MySQL-Datenbankservers, da erstere Lösung für Laien komfortabler zu warten ist (auf einer einzigen Datei basierend, daher einfach zu sichern etc.). Performancetechnisch wäre ein MySQL-Server weit überlegen, allerdings sollte eine SQLite-Datenbank bei einer Single-User Anwendung die hier anfallenden Datenmengen problemlos verarbeiten können, hier überwiegen die Vorteile gegenüber den Nachteilen.
+
+Während der Arbeitsphase bemerkten wir, dass sich die Anbindung von Lazarus-Anwendungen an Datenbanken generell problematisch gestaltet; die Komponenten für verschiedenen Datenbanktypen ähneln zwar einander, sind jedoch nicht dokumentiert. Auch ein Blick in den Quelltext half uns nicht weiter, da Bezeichner weder selbsterklärend gewählt, noch dokumentiert sind.
+Letztendlich kamen wir mit dem Durchstöbern mehrerer Delphi-Foren und Ausprobieren zu einem funktionsfähigen Zustand, wobei uns noch bis heute einige Fragen offen geblieben sind. Die Sicherheit der Daten ist jedoch nicht gefährdet.
+
+Das ER-Modell von HerderBib setzt sich aus vier Entitäten zusammen, die nachfolgend erläutert werden. Nähere Informationen zur Anzeige der Werte lassen sich der GUI-Dokumentation entnehmen..
+
+Dem Schüler (student) ist eine ID (id) zugeordnet, welche für jeden Schüler einmalig ist und diesen identifiziert. Neben dem Vornamen (first_name) und Nachnamen (last_name) wird sein Geburtsdatum (birth) gespeichert, um ihn seitens der GUI schneller identifizieren zu können, anstatt den vollen Namen eintippen zu müssen. Zusätzlich zur Klasse (class_name) wird für spätere Zwecke der Benutzername der Schuldomäne (ldap_user) gespeichert, mit dem sich der Schüler im Schulnetzwerk anmelden kann.
+
+Buchtypen (booktype) repräsentieren einzelne Buchserien (Bsp. “Elemente der Mathematik, Klasse 12, ISBN …”), von der ein oder mehrere Exemplare angeschafft wurden. Neben ISBN-Nummer (isbn), Titel (title) und Fach (subject) wird eine Regalnummer (storage) gespeichert, um das Buch in Bibliothekssituationen schneller ausgeben zu können.
+
+Jedes Buch (book) ist per ISBN (isbn) einem Buchtypen zugeordnet. Neben einer eindeutigen Identifikationsnummer (id), die auch im ins Buch geklebten Barcode enthalten ist, wird der aktuelle Zustand des Buchs (condition) auf einer Skala in Form von einer einstelligen Zahl gespeichert.
+
+Die n-zu-m-Beziehung zwischen Buch und Schüler wird als Ausleihbeziehung (rental) dargestellt, da hier noch die zusätzlichen Attribute Ausleihdatum (rental_date) und Rückgabedatum (return_date) gespeichert werden. Per Abfrage nach Buch-ID lässt sich so eine komplette Verleihhistorie anzeigen.
+
+
+
+Objektorientierung: Pablo
+
+Die Daten werden, außerhalb der Datenbank, in 4 Klassen gespeichert.
+Diese sind primär zur Zwischenspeicherung und objektorientierten Modellierung von Daten gedacht, die eigentliche Langzeitspeicherung erfolgt in der Datenbank. Für diese Zwischenspeicherung und Modellierung stehen die Klassen TStudent, TRental, TBook und TBooktype zur Verfügung. In der Datei DBConnection.pas befindet sich die Verwaltungsklasse für die Datenbank. 
+Entity-Objekte (book, booktype, student, rental) werden referenziert (als Adresse im Speicher) übergeben, um Dateninkonsiszenzen auszuschließen. Wenn in der GUI ein Objekt gelöscht wird, wird es von der TDBConnection zerstört. Daraufhin können Eigenschaften des Objekts nicht mehr abgefragt werden.
+Diese Klasse heißt "TDBConnection" und beinhaltet diverse Funktionen, die auf die Datenbank zugreifen indem sie Daten auslesen, löschen, oder einfügen. Im Konstruktor wird zuerst eine Verbindung zur Datenbank hergestellt. Auf diese wird durch die Funktionen zugegriffen solange wie das Objekt besteht. Daher sollte stets nur ein TDBConnection Objekt existieren um Komplikationen zu vermeiden, welche entstehen könnten wenn mehrere Datenbankverbindungen gleichzeitig bestehen.
+Um häufig verwendete Variablen einfach/effizient ändern zu können werden in der Datei “DBConstants.pas” einige wichtige Konstanten definiert.
+Der Vorteil in der Verwendung von Klassen zur Speicherung von Entitätsdaten im Vergleich zu simpleren Arrays liegt in der besseren objektorientierten Modellierbarkeit und Codeeffizienz, da beispielsweise bei der Funktion TDBConnection.getBookById einfach ein TBook-Objekt anstatt mehreren Strings zurückgegeben werden kann. Die Funktionen selbst sind im Code kommentiert um das Verständnis dieser zu garantieren.
+Der folgende Code ist die komplette Deklaration der TDBConnection Klasse mit Kommentaren zu den einzelnen Funktionen:
+
+
+`type`
+  `ArrayOfStudents = array of TStudent;`
+  `ArrayOfRentals = array of TRental;`
+  `ArrayOfBooks = array of TBook;`
+  `ArrayOfBooktypes = array of TBooktype;`
+
+  `///////////////////////////////////////////////////////////`
+  `//         Notes for use of TDBConnection                //`
+  `//                                                       //`
+  `//  You can call every function below, but you need to   //`
+  `//  check if there were any errors by checking that the  //`
+  `//  result of TDBConnection.getError function is NIL.    //`
+  `//                                                       //`
+  `///////////////////////////////////////////////////////////`
+
+  `TDBConnection = class`
+  `public`
+    `/////////////////////////////////////////////////////////`
+    `//             STUDENT                                 //`
+    `/////////////////////////////////////////////////////////`
+
+    `// Returns an array of all students`
+    `// result: array of student objects`
+    `function getStudents: ArrayOfStudents;`
+
+    `// Returns an array of all students with given first name`
+    `// parameter: first name pattern. "%" can be used as a placeholder`
+    `// result: array of student objects`
+    `function getStudentsByFirstNamePattern(firstName: string): ArrayOfStudents;`
+
+    `// Returns an array of all students with given last name`
+    `// parameter: last name pattern. "%" can be used as a placeholder`
+    `// result: array of student objects`
+    `function getStudentsByLastNamePattern(lastName: string): ArrayOfStudents;`
+
+    `// Returns an array of all students with given class name`
+    `// parameter: class name`
+    `// result: array of student objects`
+    `function getStudentsByClassName(classN: string): ArrayOfStudents;`
+
+    `// Returns student object with given id`
+    `// parameter: student id`
+    `// result: student object`
+    `function getStudentById(id: LargeInt): TStudent;`
+
+    `// Returns an array of all students object with given birthdate`
+    `// parameter: TDate object (birthdate)`
+    `// result: array of student objects`
+    `function getStudentsByBirthdate(birthdate: TDate): ArrayOfStudents;`
+
+    `// Returns an array of all students with given ldap username`
+    `// parameter: student's ldap username. "%" can be used as a placeholder`
+    `// result: array of student objects`
+    `function getStudentsByLDAPUserPattern(ldap_user: string): ArrayOfStudents;`
+
+    `// Returns student who rented a book, nil if the book is not rented`
+    `// parameter: book object`
+    `// result: student object`
+    `function getStudentWhoRentedBook(book: TBook): TStudent;`
+
+    `// Returns an array of Students matching the given parameters`
+    `// parameter: first name, last name, class name, birthdate`
+    `// result: array of student objects`
+    `function getStudentsByFistLastClassNameBirthdate(fname, lname, cname: string;`
+      `birth: TDate): ArrayOfStudents;`
+
+    `// updateInserts student object into database. Either updates an existing one or inserts a new one`
+    `// parameter: student object`
+    `// result: TRUE on success`
+    `function updateInsertStudent(var student: TStudent): boolean;`
+
+    `// Deletes a student and destroys the object`
+    `// parameter: student object`
+    `// result: TRUE on success`
+    `function deleteStudent(var student: TStudent): boolean;`
+
+
+    `/////////////////////////////////////////////////////////`
+    `//             RENTAL                                  //`
+    `/////////////////////////////////////////////////////////`
+
+    `// Returns an array of all rentals`
+    `// result: array of rental objects`
+    `function getRentals: ArrayOfRentals;`
+
+    `// Returns an array of all rentals with given student and book`
+    `// parameter: student, book objects`
+    `// result: array of rental objects`
+    `function getAllRentalsByBookAndStudent(var student: TStudent;`
+      `var book: TBook): ArrayOfRentals;`
+
+    `// Checks if there are unreturned rentals for a specific book`
+    `// parameter: book object`
+    `// result: true when rentals exist that match this criteria`
+    `function existsUnreturnedRentalByBook(var book: TBook): boolean;`
+
+    `// updateInserts rental object into database. Either updates an existing one or inserts a new one`
+    `// parameter: rental object`
+    `// result: TRUE on success`
+    `function updateInsertRental(var rental: TRental): boolean;`
+
+    `// Deletes a rental and destroys the object`
+    `// parameter: rental object`
+    `// result: TRUE on success`
+    `function deleteRental(var rental: TRental): boolean;`
+
+    `// Deletes all returned rentals older than a certain date`
+    `// parameter: date`
+    `// result: Amount of deleted rentals on success, -1 on error`
+    `function deleteReturnedRentalOlderThan(date: TDate): integer;`
+
+    `/////////////////////////////////////////////////////////`
+    `//             BOOK                                    //`
+    `/////////////////////////////////////////////////////////`
+
+    `// Returns an array of all books`
+    `// result: array of book objects`
+    `function getBooks: ArrayOfBooks;`
+
+    `// Returns the book object by given book id or NIL if the book does not exist`
+    `// parameter: book id`
+    `// result: book object | nil`
+    `function getBookById(id: LargeInt): TBook;`
+
+    `// updateInserts book object into database. Either updates an existing one or inserts a new one`
+    `// parameter: book object`
+    `// result: TRUE on success`
+    `function updateInsertBook(var book: TBook): boolean;`
+
+    `// Deletes a book and destroys the object`
+    `// parameter: book object`
+    `// result: TRUE on success`
+    `function deleteBook(var book: TBook): boolean;`
+
+    `/////////////////////////////////////////////////////////`
+    `//             BOOKTYPE                                //`
+    `/////////////////////////////////////////////////////////`
+
+    `// Returns an array of all booktypes`
+    `// result: array of booktype objects`
+    `function getBooktypes: ArrayOfBooktypes;`
+
+    `// Returns the Booktype of an ISBN Number`
+    `// parameter: isbn`
+    `// result: TBooktype on success, NIL on failure`
+    `function getBooktypeByIsbn(isbn: string): TBooktype;`
+
+    `// updateInserts booktype object into database. Either updates an existing one or inserts a new one`
+    `// parameter: booktype object`
+    `// result: TRUE on success`
+    `function updateInsertBooktype(var booktype: TBooktype): boolean;`
+
+    `// Deletes a booktype and destroys the object`
+    `// parameter: booktype object`
+    `// result: TRUE on success`
+    `function deleteBooktype(var booktype: TBooktype): boolean;`
+
+    `/////////////////////////////////////////////////////////`
+
+    `// Returns the current Error Object`
+    `// result: Error Object (DBError, Type: Exception)`
+    `function getError: Exception;`
+
+    `/////////////////////////////////////////////////////////`
+
+    `// Opens database connection`
+    `// parameter: file path to sqlite file`
+    `constructor Create(databasePath: string);`
+
+    `// Closes the database connection`
+    `destructor Destroy;`
+
+    `// Checks if conncetion to database was successful`
+    `// result: TRUE on success`
+    `function isConnected: boolean;`
+
+  `private`
+    `procedure setStudentFields(var resultVar: ArrayOfStudents; returnOne: boolean);`
+    `procedure setRentalFields(var resultVar: ArrayOfRentals; returnOne: boolean);`
+    `procedure setBookFields(var resultVar: ArrayOfBooks; returnOne: boolean);`
+    `procedure setBooktypeFields(var resultVar: ArrayOfBooktypes; returnOne: boolean);`
+
+  `private`
+    `SQLite3Connection: TSQLite3Connection;`
+    `SQLQuery: TSQLQuery;`
+    `SQLTransaction: TSQLTransaction;`
+    `DBError: Exception;`
+  `end;`
+
 
 ## Management-Klasse
 ### "Controller"
