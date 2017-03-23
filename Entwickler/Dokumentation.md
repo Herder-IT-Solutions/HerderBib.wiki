@@ -67,194 +67,194 @@ Der Vorteil in der Verwendung von Klassen zur Speicherung von Entitätsdaten im 
 Der folgende Code ist die komplette Deklaration der TDBConnection Klasse mit Kommentaren zu den einzelnen Funktionen:
 
 
-`type`
-  `ArrayOfStudents = array of TStudent;`
-  `ArrayOfRentals = array of TRental;`
-  `ArrayOfBooks = array of TBook;`
-  `ArrayOfBooktypes = array of TBooktype;`
+`type
+  ArrayOfStudents = array of TStudent;
+  ArrayOfRentals = array of TRental;
+  ArrayOfBooks = array of TBook;
+  ArrayOfBooktypes = array of TBooktype;
 
-  `///////////////////////////////////////////////////////////`
-  `//         Notes for use of TDBConnection                //`
-  `//                                                       //`
-  `//  You can call every function below, but you need to   //`
-  `//  check if there were any errors by checking that the  //`
-  `//  result of TDBConnection.getError function is NIL.    //`
-  `//                                                       //`
-  `///////////////////////////////////////////////////////////`
+  ///////////////////////////////////////////////////////////
+  //         Notes for use of TDBConnection                //
+  //                                                       //
+  //  You can call every function below, but you need to   //
+  //  check if there were any errors by checking that the  //
+  //  result of TDBConnection.getError function is NIL.    //
+  //                                                       //
+  ///////////////////////////////////////////////////////////
 
-  `TDBConnection = class`
-  `public`
-    `/////////////////////////////////////////////////////////`
-    `//             STUDENT                                 //`
-    `/////////////////////////////////////////////////////////`
+  TDBConnection = class
+  public
+    /////////////////////////////////////////////////////////
+    //             STUDENT                                 //
+    /////////////////////////////////////////////////////////
 
-    `// Returns an array of all students`
-    `// result: array of student objects`
-    `function getStudents: ArrayOfStudents;`
+    // Returns an array of all students
+    // result: array of student objects
+    function getStudents: ArrayOfStudents;
 
-    `// Returns an array of all students with given first name`
-    `// parameter: first name pattern. "%" can be used as a placeholder`
-    `// result: array of student objects`
-    `function getStudentsByFirstNamePattern(firstName: string): ArrayOfStudents;`
+    // Returns an array of all students with given first name
+    // parameter: first name pattern. "%" can be used as a placeholder
+    // result: array of student objects
+    function getStudentsByFirstNamePattern(firstName: string): ArrayOfStudents;
 
-    `// Returns an array of all students with given last name`
-    `// parameter: last name pattern. "%" can be used as a placeholder`
-    `// result: array of student objects`
-    `function getStudentsByLastNamePattern(lastName: string): ArrayOfStudents;`
+    // Returns an array of all students with given last name
+    // parameter: last name pattern. "%" can be used as a placeholder
+    // result: array of student objects
+    function getStudentsByLastNamePattern(lastName: string): ArrayOfStudents;
 
-    `// Returns an array of all students with given class name`
-    `// parameter: class name`
-    `// result: array of student objects`
-    `function getStudentsByClassName(classN: string): ArrayOfStudents;`
+    // Returns an array of all students with given class name
+    // parameter: class name
+    // result: array of student objects
+    function getStudentsByClassName(classN: string): ArrayOfStudents;
 
-    `// Returns student object with given id`
-    `// parameter: student id`
-    `// result: student object`
-    `function getStudentById(id: LargeInt): TStudent;`
+    // Returns student object with given id
+    // parameter: student id
+    // result: student object
+    function getStudentById(id: LargeInt): TStudent;
 
-    `// Returns an array of all students object with given birthdate`
-    `// parameter: TDate object (birthdate)`
-    `// result: array of student objects`
-    `function getStudentsByBirthdate(birthdate: TDate): ArrayOfStudents;`
+    // Returns an array of all students object with given birthdate
+    // parameter: TDate object (birthdate)
+    // result: array of student objects
+    function getStudentsByBirthdate(birthdate: TDate): ArrayOfStudents;
 
-    `// Returns an array of all students with given ldap username`
-    `// parameter: student's ldap username. "%" can be used as a placeholder`
-    `// result: array of student objects`
-    `function getStudentsByLDAPUserPattern(ldap_user: string): ArrayOfStudents;`
+    // Returns an array of all students with given ldap username
+    // parameter: student's ldap username. "%" can be used as a placeholder
+    // result: array of student objects
+    function getStudentsByLDAPUserPattern(ldap_user: string): ArrayOfStudents;
 
-    `// Returns student who rented a book, nil if the book is not rented`
-    `// parameter: book object`
-    `// result: student object`
-    `function getStudentWhoRentedBook(book: TBook): TStudent;`
+    // Returns student who rented a book, nil if the book is not rented
+    // parameter: book object
+    // result: student object
+    function getStudentWhoRentedBook(book: TBook): TStudent;
 
-    `// Returns an array of Students matching the given parameters`
-    `// parameter: first name, last name, class name, birthdate`
-    `// result: array of student objects`
-    `function getStudentsByFistLastClassNameBirthdate(fname, lname, cname: string;`
-      `birth: TDate): ArrayOfStudents;`
+    // Returns an array of Students matching the given parameters
+    // parameter: first name, last name, class name, birthdate
+    // result: array of student objects
+    function getStudentsByFistLastClassNameBirthdate(fname, lname, cname: string;
+      birth: TDate): ArrayOfStudents;
 
-    `// updateInserts student object into database. Either updates an existing one or inserts a new one`
-    `// parameter: student object`
-    `// result: TRUE on success`
-    `function updateInsertStudent(var student: TStudent): boolean;`
+    // updateInserts student object into database. Either updates an existing one or inserts a new one
+    // parameter: student object
+    // result: TRUE on success
+    function updateInsertStudent(var student: TStudent): boolean;
 
-    `// Deletes a student and destroys the object`
-    `// parameter: student object`
-    `// result: TRUE on success`
-    `function deleteStudent(var student: TStudent): boolean;`
+    // Deletes a student and destroys the object
+    // parameter: student object
+    // result: TRUE on success
+    function deleteStudent(var student: TStudent): boolean;
 
 
-    `/////////////////////////////////////////////////////////`
-    `//             RENTAL                                  //`
-    `/////////////////////////////////////////////////////////`
+    /////////////////////////////////////////////////////////
+    //             RENTAL                                  //
+    /////////////////////////////////////////////////////////
 
-    `// Returns an array of all rentals`
-    `// result: array of rental objects`
-    `function getRentals: ArrayOfRentals;`
+    // Returns an array of all rentals
+    // result: array of rental objects
+    function getRentals: ArrayOfRentals;
 
-    `// Returns an array of all rentals with given student and book`
-    `// parameter: student, book objects`
-    `// result: array of rental objects`
-    `function getAllRentalsByBookAndStudent(var student: TStudent;`
-      `var book: TBook): ArrayOfRentals;`
+    // Returns an array of all rentals with given student and book
+    // parameter: student, book objects
+    // result: array of rental objects
+    function getAllRentalsByBookAndStudent(var student: TStudent;
+      var book: TBook): ArrayOfRentals;
 
-    `// Checks if there are unreturned rentals for a specific book`
-    `// parameter: book object`
-    `// result: true when rentals exist that match this criteria`
-    `function existsUnreturnedRentalByBook(var book: TBook): boolean;`
+    // Checks if there are unreturned rentals for a specific book
+    // parameter: book object
+    // result: true when rentals exist that match this criteria
+    function existsUnreturnedRentalByBook(var book: TBook): boolean;
 
-    `// updateInserts rental object into database. Either updates an existing one or inserts a new one`
-    `// parameter: rental object`
-    `// result: TRUE on success`
-    `function updateInsertRental(var rental: TRental): boolean;`
+    // updateInserts rental object into database. Either updates an existing one or inserts a new one
+    // parameter: rental object
+    // result: TRUE on success
+    function updateInsertRental(var rental: TRental): boolean;
 
-    `// Deletes a rental and destroys the object`
-    `// parameter: rental object`
-    `// result: TRUE on success`
-    `function deleteRental(var rental: TRental): boolean;`
+    // Deletes a rental and destroys the object
+    // parameter: rental object
+    // result: TRUE on success
+    function deleteRental(var rental: TRental): boolean;
 
-    `// Deletes all returned rentals older than a certain date`
-    `// parameter: date`
-    `// result: Amount of deleted rentals on success, -1 on error`
-    `function deleteReturnedRentalOlderThan(date: TDate): integer;`
+    // Deletes all returned rentals older than a certain date
+    // parameter: date
+    // result: Amount of deleted rentals on success, -1 on error
+    function deleteReturnedRentalOlderThan(date: TDate): integer;
 
-    `/////////////////////////////////////////////////////////`
-    `//             BOOK                                    //`
-    `/////////////////////////////////////////////////////////`
+    /////////////////////////////////////////////////////////
+    //             BOOK                                    //
+    /////////////////////////////////////////////////////////
 
-    `// Returns an array of all books`
-    `// result: array of book objects`
-    `function getBooks: ArrayOfBooks;`
+    // Returns an array of all books
+    // result: array of book objects
+    function getBooks: ArrayOfBooks;
 
-    `// Returns the book object by given book id or NIL if the book does not exist`
-    `// parameter: book id`
-    `// result: book object | nil`
-    `function getBookById(id: LargeInt): TBook;`
+    // Returns the book object by given book id or NIL if the book does not exist
+    // parameter: book id
+    // result: book object | nil
+    function getBookById(id: LargeInt): TBook;
 
-    `// updateInserts book object into database. Either updates an existing one or inserts a new one`
-    `// parameter: book object`
-    `// result: TRUE on success`
-    `function updateInsertBook(var book: TBook): boolean;`
+    // updateInserts book object into database. Either updates an existing one or inserts a new one
+    // parameter: book object
+    // result: TRUE on success
+    function updateInsertBook(var book: TBook): boolean;
 
-    `// Deletes a book and destroys the object`
-    `// parameter: book object`
-    `// result: TRUE on success`
-    `function deleteBook(var book: TBook): boolean;`
+    // Deletes a book and destroys the object
+    // parameter: book object
+    // result: TRUE on success
+    function deleteBook(var book: TBook): boolean;
 
-    `/////////////////////////////////////////////////////////`
-    `//             BOOKTYPE                                //`
-    `/////////////////////////////////////////////////////////`
+    /////////////////////////////////////////////////////////
+    //             BOOKTYPE                                //
+    /////////////////////////////////////////////////////////
 
-    `// Returns an array of all booktypes`
-    `// result: array of booktype objects`
-    `function getBooktypes: ArrayOfBooktypes;`
+    // Returns an array of all booktypes
+    // result: array of booktype objects
+    function getBooktypes: ArrayOfBooktypes;
 
-    `// Returns the Booktype of an ISBN Number`
-    `// parameter: isbn`
-    `// result: TBooktype on success, NIL on failure`
-    `function getBooktypeByIsbn(isbn: string): TBooktype;`
+    // Returns the Booktype of an ISBN Number
+    // parameter: isbn
+    // result: TBooktype on success, NIL on failure
+    function getBooktypeByIsbn(isbn: string): TBooktype;
 
-    `// updateInserts booktype object into database. Either updates an existing one or inserts a new one`
-    `// parameter: booktype object`
-    `// result: TRUE on success`
-    `function updateInsertBooktype(var booktype: TBooktype): boolean;`
+    // updateInserts booktype object into database. Either updates an existing one or inserts a new one
+    // parameter: booktype object
+    // result: TRUE on success
+    function updateInsertBooktype(var booktype: TBooktype): boolean;
 
-    `// Deletes a booktype and destroys the object`
-    `// parameter: booktype object`
-    `// result: TRUE on success`
-    `function deleteBooktype(var booktype: TBooktype): boolean;`
+    // Deletes a booktype and destroys the object
+    // parameter: booktype object
+    // result: TRUE on success
+    function deleteBooktype(var booktype: TBooktype): boolean;
 
-    `/////////////////////////////////////////////////////////`
+    /////////////////////////////////////////////////////////
 
-    `// Returns the current Error Object`
-    `// result: Error Object (DBError, Type: Exception)`
-    `function getError: Exception;`
+    // Returns the current Error Object
+    // result: Error Object (DBError, Type: Exception)
+    function getError: Exception;
 
-    `/////////////////////////////////////////////////////////`
+    /////////////////////////////////////////////////////////
 
-    `// Opens database connection`
-    `// parameter: file path to sqlite file`
-    `constructor Create(databasePath: string);`
+    // Opens database connection
+    // parameter: file path to sqlite file
+    constructor Create(databasePath: string);
 
-    `// Closes the database connection`
-    `destructor Destroy;`
+    // Closes the database connection
+    destructor Destroy;
 
-    `// Checks if conncetion to database was successful`
-    `// result: TRUE on success`
-    `function isConnected: boolean;`
+    // Checks if conncetion to database was successful
+    // result: TRUE on success
+    function isConnected: boolean;
 
-  `private`
-    `procedure setStudentFields(var resultVar: ArrayOfStudents; returnOne: boolean);`
-    `procedure setRentalFields(var resultVar: ArrayOfRentals; returnOne: boolean);`
-    `procedure setBookFields(var resultVar: ArrayOfBooks; returnOne: boolean);`
-    `procedure setBooktypeFields(var resultVar: ArrayOfBooktypes; returnOne: boolean);`
+  private
+    procedure setStudentFields(var resultVar: ArrayOfStudents; returnOne: boolean);
+    procedure setRentalFields(var resultVar: ArrayOfRentals; returnOne: boolean);
+    procedure setBookFields(var resultVar: ArrayOfBooks; returnOne: boolean);
+    procedure setBooktypeFields(var resultVar: ArrayOfBooktypes; returnOne: boolean);
 
-  `private`
-    `SQLite3Connection: TSQLite3Connection;`
-    `SQLQuery: TSQLQuery;`
-    `SQLTransaction: TSQLTransaction;`
-    `DBError: Exception;`
-  `end;`
+  private
+    SQLite3Connection: TSQLite3Connection;
+    SQLQuery: TSQLQuery;
+    SQLTransaction: TSQLTransaction;
+    DBError: Exception;
+  end;`
 
 
 ## Management-Klasse
