@@ -321,7 +321,5 @@ Die meisten Buttons greifen direkt auf eine Funktion aus TManagement zu, gelegen
 Sollte die GUI erweitert werden müssen können jederzeit neue Tabs erstellt werden oder neue Elemente in bestehende Tabs eingefügt werden. Die neuen Aufgaben müssen aber selbstverständlich mit entsprechenden Funktionen aus TManagement unterstützt werden.
 In allen Aufgabenbereichen werden "Exceptions" abgefangen um zu verhindern, dass das Programm während der Benutzung abstürzt,  sollte der Nutzer eine falsche Eingabe tätigen. Stattdessen  wird ihm eine Fehlermeldung angezeigt, die ihn auf seinen Fehler hinweist und die er bei Bedarf in der Wiki nachschlagen kann.
 
-- "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
-
 ## Barcode-Generator
 Dokumentation [hier](https://github.com/Herder-IT-Solutions/HerderBib/raw/development/documentation/barcode-generator/barcode_documentation.pdf)
