@@ -324,4 +324,4 @@ In allen Aufgabenbereichen werden "Exceptions" abgefangen um zu verhindern, dass
 - "Wie wird wo an welcher Stelle zugegriffen?" Zitat Herr Nuck
 
 ## Barcode-Generator
-**Bitte Pauls PDF verlinken!**
+Dokumentation [hier](https://github.com/Herder-IT-Solutions/HerderBib/raw/development/documentation/barcode-generator/barcode_documentation.pdf)
