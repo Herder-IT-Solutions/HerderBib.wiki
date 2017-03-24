@@ -325,3 +325,5 @@ In allen Aufgabenbereichen werden "Exceptions" abgefangen um zu verhindern, dass
 
 ## Barcode-Generator
 Dokumentation [hier](https://github.com/Herder-IT-Solutions/HerderBib/raw/development/documentation/barcode-generator/barcode_documentation.pdf)
+
+![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/barcode-generator/barcode_documentation.pdf)
