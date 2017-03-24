@@ -23,8 +23,6 @@ Es war die Absicht des Entwicklerteams den Quellcode nachvollziehbar zu Struktur
 ## Datenbank
 ### "Model"
 
-TODOs:
-
 ![ER-Modell](https://github.com/Herder-IT-Solutions/HerderBib/blob/development/documentation/database/database-ER-model.png)
 
 ### ER-Modell
