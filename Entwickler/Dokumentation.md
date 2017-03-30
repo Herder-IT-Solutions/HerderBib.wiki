@@ -300,7 +300,7 @@ Auch die Funktionen in der Implementation sind unter den Gliederungspunkten alph
 An unübersichtlichen oder schwierigen Stellen unterstützen weitere Kommentare das Verständnis.
 
 Die uDBManagement ist in jeder Hinsicht erweiterbar, solange man die Trennung von Datenbankzugriffen in der DBConnection
-von den verwaltenden Funktionen in der uDBManagement klar beibehält. Variablen sind eindeutig erkennbar oder beschienen
+von den verwaltenden Funktionen in der uDBManagement klar beibehält. Variablen sind eindeutig erkennbar oder beschrieben
 und solange Rücksprache mit der Datenbank Gruppe gehalten wird, ist der Zugriff auf deren Funktionen einfach.
 Es ist wichtig dass bei einer Erweiterung beide Gruppen gut zusammenarbeiten und kommunizieren.
 
