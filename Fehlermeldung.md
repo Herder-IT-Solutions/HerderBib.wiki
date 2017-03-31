@@ -5,3 +5,4 @@
 * **Fehler 4:** Die eingegebene ISBN ist keinem Buchtyp zugeordnet.
 * **Fehler 5:** Die Buch-Identifikationsnummer ist keinem Buch zugeordnet. Dieser Fehler tritt auf, wenn Sie ein Buch verändern oder den Code neu ausdrucken wollen, aber in der Datenbank der eingegebenen Nummer kein Buch zugeordnet ist.
 * **Fehler 6:** Das Buch ist bereits ausgeliehen.
+* **Fehler 7:** Der Barcode ist nicht in der Warteschlange und kann nicht gelöscht werden. Dies könnte zum Beispiel daran liegen, dass noch kein Buch ausgeliehen wurde.
