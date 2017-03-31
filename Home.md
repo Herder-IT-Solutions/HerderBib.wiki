@@ -13,3 +13,4 @@ Sind Sie auf eine [[Fehlermeldung]] gestoßen?
 
 Wie habe ich Zugriff auf [[Git vom Schulnetzwerk]] aus?
 
+Welche [Konfigurationen](https://github.com/Herder-IT-Solutions/HerderBib/wiki/Konfigurationsdatei) gibt es und wie werden sie gespeichert?
